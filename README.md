@@ -59,13 +59,33 @@ Checkpoints are on the Hugging Face Hub under `AdarshSingh7647`. Base models are
 
 | Task | Student | std-CoT | Eklav |
 |---|---|---|---|
+| Passage reranking | Qwen3-0.6B | [Std-SFT-Passage-0.6B](https://huggingface.co/AdarshSingh7647/Std-SFT-Passage-0.6B) | [Eklav-Passage-0.6B](https://huggingface.co/AdarshSingh7647/Eklav-Passage-0.6B) |
 | Passage reranking | Qwen3-4B | [Std-SFT-Passage-4B](https://huggingface.co/AdarshSingh7647/Std-SFT-Passage-4B) | [Eklav-Passage-4B](https://huggingface.co/AdarshSingh7647/Eklav-Passage-4B) |
 | Passage reranking | Qwen3-8B | [Std-SFT-Passage-8B](https://huggingface.co/AdarshSingh7647/Std-SFT-Passage-8B) | [Eklav-Passage-8B](https://huggingface.co/AdarshSingh7647/Eklav-Passage-8B) |
 | Passage reranking | GLM-Z1-9B | [Std-SFT-Passage-9B](https://huggingface.co/AdarshSingh7647/Std-SFT-Passage-9B) | [Eklav-Passage-9B](https://huggingface.co/AdarshSingh7647/Eklav-Passage-9B) |
 | Passage reranking | Qwen3-14B | [Std-SFT-Passage-14B](https://huggingface.co/AdarshSingh7647/Std-SFT-Passage-14B) | [Eklav-Passage-14B](https://huggingface.co/AdarshSingh7647/Eklav-Passage-14B) |
+| Passage reranking | Qwen3-32B | [Std-SFT-Passage-32B](https://huggingface.co/AdarshSingh7647/Std-SFT-Passage-32B) | [Eklav-Passage-32B](https://huggingface.co/AdarshSingh7647/Eklav-Passage-32B) |
 | Table reranking | Qwen3-8B | [Std-SFT-Table-8B](https://huggingface.co/AdarshSingh7647/Std-SFT-Table-8B) | [Eklav-Table-8B](https://huggingface.co/AdarshSingh7647/Eklav-Table-8B) |
 
 Naive-SFT table checkpoint (Qwen3-8B): [Naive-SFT-Table-8B](https://huggingface.co/AdarshSingh7647/Naive-SFT-Table-8B).
+
+Ablation checkpoints (Qwen3-8B passage reranking; each model card lists its exact paper scores and links to the others):
+
+| Checkpoint | What differs |
+|---|---|
+| [Naive-SFT-Passage-8B](https://huggingface.co/AdarshSingh7647/Naive-SFT-Passage-8B) | answer only, no teacher context (0% prefix) |
+| [Eklav-Passage-8B-Hint10](https://huggingface.co/AdarshSingh7647/Eklav-Passage-8B-Hint10) | Eklav with a 10% prefix |
+| [Eklav-Passage-8B-Hint25](https://huggingface.co/AdarshSingh7647/Eklav-Passage-8B-Hint25) | Eklav with a 25% prefix (best on BRIGHT and BEIR) |
+| [Eklav-Passage-8B-Hint75](https://huggingface.co/AdarshSingh7647/Eklav-Passage-8B-Hint75) | Eklav with a 75% prefix |
+| [Eklav-Passage-8B-Hint100](https://huggingface.co/AdarshSingh7647/Eklav-Passage-8B-Hint100) | Eklav with the full filtered trace in the prompt |
+| [Placement-Control-Passage-8B](https://huggingface.co/AdarshSingh7647/Placement-Control-Passage-8B) | the same 50% prefix placed in the response with no loss on it |
+| [Std-SFT-LenMatched-Passage-8B](https://huggingface.co/AdarshSingh7647/Std-SFT-LenMatched-Passage-8B) | std-CoT on the 50% prefix and the verdict only (length matched) |
+| [Remain-W1-Passage-8B](https://huggingface.co/AdarshSingh7647/Remain-W1-Passage-8B) | Eklav plus the remaining half of the trace in the response, loss weight 1.0 |
+| [Remain-W03-Passage-8B](https://huggingface.co/AdarshSingh7647/Remain-W03-Passage-8B) | Eklav plus the remaining half of the trace in the response, loss weight 0.3 |
+| [Eklav-Passage-8B-R1-10k](https://huggingface.co/AdarshSingh7647/Eklav-Passage-8B-R1-10k) | Eklav with 10k DeepSeek-R1 traces |
+| [Std-SFT-Passage-8B-R1-10k](https://huggingface.co/AdarshSingh7647/Std-SFT-Passage-8B-R1-10k) | std-CoT with 10k DeepSeek-R1 traces |
+| [Eklav-Passage-8B-GPTOSS-10k](https://huggingface.co/AdarshSingh7647/Eklav-Passage-8B-GPTOSS-10k) | Eklav with 10k gpt-oss-120b traces |
+| [Std-SFT-Passage-8B-GPTOSS-10k](https://huggingface.co/AdarshSingh7647/Std-SFT-Passage-8B-GPTOSS-10k) | std-CoT with 10k gpt-oss-120b traces |
 
 ## Results
 
