@@ -1,0 +1,22 @@
+{
+  "benchmark": "beir_rank1",
+  "subset": "DBPedia",
+  "n_queries": 400,
+  "mrr": 0.7256,
+  "recall@1": 0.0743,
+  "precision@1": 0.635,
+  "ndcg@1": 0.635,
+  "perfect_recall@1": 0.015,
+  "recall@5": 0.1744,
+  "precision@5": 0.4285,
+  "ndcg@5": 0.4984,
+  "perfect_recall@5": 0.0325,
+  "recall@10": 0.2248,
+  "precision@10": 0.3342,
+  "ndcg@10": 0.4485,
+  "perfect_recall@10": 0.035,
+  "recall@20": 0.29,
+  "precision@20": 0.2482,
+  "ndcg@20": 0.4106,
+  "perfect_recall@20": 0.0425
+}

@@ -1,0 +1,17 @@
+{
+ "tag": "qwen3_14b_eklav_best",
+ "n": 500,
+ "n_correct": 457,
+ "pass_at_1": 0.914,
+ "boxed_rate": 0.958,
+ "pct_correct": 91.4,
+ "pct_wrong": 4.4,
+ "pct_wrong_format": 4.2,
+ "elapsed_s": 520.9888920783997,
+ "avg_time_per_query_s": 1.0419777841567994,
+ "throughput_tok_per_s": 2872.0113283621317,
+ "avg_reasoning_tokens": 2628.37,
+ "chunked": true,
+ "chunk_size": 500,
+ "n_chunks": 1
+}

@@ -1,0 +1,14 @@
+{
+ "tag": "glm_z1_9b_stdcot_final",
+ "n": 1319,
+ "n_correct": 1259,
+ "pass_at_1": 0.954510993176649,
+ "boxed_rate": 1.0,
+ "pct_correct": 95.4510993176649,
+ "pct_wrong": 4.548900682335102,
+ "pct_wrong_format": 0.0,
+ "elapsed_s": 279.5323579311371,
+ "avg_time_per_query_s": 0.2119274889546149,
+ "throughput_tok_per_s": 5525.80034537727,
+ "avg_reasoning_tokens": 968.0060652009098
+}

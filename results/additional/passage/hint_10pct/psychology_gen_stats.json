@@ -1,0 +1,19 @@
+{
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "gpu_compute_cap": "8.0",
+  "gpu_driver": "615.71.09",
+  "benchmark": "bright",
+  "subset": "psychology",
+  "model_tag": "hint10_bright_psychology",
+  "n_queries": 101,
+  "n_pairs": 10100,
+  "max_output_tokens": 4096,
+  "max_model_len": 20000,
+  "max_prompt_tokens": 15648,
+  "n_reached_4096": 2,
+  "n_over_4096": 0,
+  "n_hit_cap": 2,
+  "n_repaired": 2,
+  "mean_gen_tokens": 181.01,
+  "max_gen_tokens": 4096
+}

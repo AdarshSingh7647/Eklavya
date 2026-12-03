@@ -1,0 +1,22 @@
+{
+ "benchmark": "bright",
+ "subset": "psychology",
+ "n_queries": 101,
+ "mrr": 0.4583,
+ "recall@1": 0.1687,
+ "precision@1": 0.3465,
+ "ndcg@1": 0.3465,
+ "perfect_recall@1": 0.1188,
+ "recall@5": 0.3859,
+ "precision@5": 0.2198,
+ "ndcg@5": 0.3954,
+ "perfect_recall@5": 0.2673,
+ "recall@10": 0.485,
+ "precision@10": 0.1594,
+ "ndcg@10": 0.4159,
+ "perfect_recall@10": 0.3267,
+ "recall@20": 0.5671,
+ "precision@20": 0.1104,
+ "ndcg@20": 0.4335,
+ "perfect_recall@20": 0.4158
+}

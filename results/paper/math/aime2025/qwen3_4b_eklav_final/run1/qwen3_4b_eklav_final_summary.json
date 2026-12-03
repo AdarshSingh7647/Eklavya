@@ -1,0 +1,14 @@
+{
+ "tag": "qwen3_4b_eklav_final",
+ "n": 30,
+ "n_correct": 12,
+ "pass_at_1": 0.4,
+ "boxed_rate": 1.0,
+ "pct_correct": 40.0,
+ "pct_wrong": 60.0,
+ "pct_wrong_format": 0.0,
+ "elapsed_s": 142.21494698524475,
+ "avg_time_per_query_s": 4.7404982328414915,
+ "throughput_tok_per_s": 1840.7840072335098,
+ "avg_reasoning_tokens": 8203.9
+}

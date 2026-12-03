@@ -1,0 +1,22 @@
+{
+  "benchmark": "bright",
+  "subset": "pony",
+  "n_queries": 112,
+  "mrr": 0.5699,
+  "recall@1": 0.0188,
+  "precision@1": 0.3482,
+  "ndcg@1": 0.3482,
+  "perfect_recall@1": 0.0,
+  "recall@5": 0.1078,
+  "precision@5": 0.3518,
+  "ndcg@5": 0.3564,
+  "perfect_recall@5": 0.0089,
+  "recall@10": 0.1816,
+  "precision@10": 0.3116,
+  "ndcg@10": 0.3347,
+  "perfect_recall@10": 0.0179,
+  "recall@20": 0.2827,
+  "precision@20": 0.2598,
+  "ndcg@20": 0.312,
+  "perfect_recall@20": 0.0179
+}

@@ -1,0 +1,22 @@
+{
+ "benchmark": "bright",
+ "subset": "earth_science",
+ "n_queries": 116,
+ "mrr": 0.6165,
+ "recall@1": 0.2046,
+ "precision@1": 0.5,
+ "ndcg@1": 0.5,
+ "perfect_recall@1": 0.0948,
+ "recall@5": 0.4163,
+ "precision@5": 0.2707,
+ "ndcg@5": 0.4538,
+ "perfect_recall@5": 0.2069,
+ "recall@10": 0.5254,
+ "precision@10": 0.1828,
+ "ndcg@10": 0.477,
+ "perfect_recall@10": 0.2759,
+ "recall@20": 0.6231,
+ "precision@20": 0.1198,
+ "ndcg@20": 0.5103,
+ "perfect_recall@20": 0.3707
+}

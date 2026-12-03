@@ -1,0 +1,17 @@
+{
+ "average_ndcg@10_x100": 31.73,
+ "per_subset_ndcg@10": {
+  "pony": 0.3171,
+  "aops": 0.0893,
+  "leetcode": 0.2598,
+  "stackoverflow": 0.2971,
+  "theoremqa_questions": 0.2866,
+  "theoremqa_theorems": 0.4058,
+  "economics": 0.2959,
+  "robotics": 0.2511,
+  "biology": 0.4837,
+  "earth_science": 0.4041,
+  "psychology": 0.3956,
+  "sustainable_living": 0.3213
+ }
+}

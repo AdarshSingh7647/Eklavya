@@ -1,0 +1,14 @@
+{
+ "tag": "phi4_mini_reasoning_eklav_final",
+ "n": 1319,
+ "n_correct": 1159,
+ "pass_at_1": 0.8786959818043972,
+ "boxed_rate": 0.9711902956785443,
+ "pct_correct": 87.86959818043972,
+ "pct_wrong": 9.249431387414708,
+ "pct_wrong_format": 2.8809704321455647,
+ "elapsed_s": 7530.579816818237,
+ "avg_time_per_query_s": 5.709309944517238,
+ "throughput_tok_per_s": 1580.3994233512362,
+ "avg_reasoning_tokens": 7334.366944655042
+}

@@ -1,0 +1,22 @@
+{
+  "benchmark": "bright",
+  "subset": "sustainable_living",
+  "n_queries": 108,
+  "mrr": 0.4142,
+  "recall@1": 0.1048,
+  "precision@1": 0.2685,
+  "ndcg@1": 0.2685,
+  "perfect_recall@1": 0.0556,
+  "recall@5": 0.3061,
+  "precision@5": 0.1944,
+  "ndcg@5": 0.306,
+  "perfect_recall@5": 0.1667,
+  "recall@10": 0.4495,
+  "precision@10": 0.15,
+  "ndcg@10": 0.3476,
+  "perfect_recall@10": 0.2685,
+  "recall@20": 0.5067,
+  "precision@20": 0.0944,
+  "ndcg@20": 0.3664,
+  "perfect_recall@20": 0.3241
+}

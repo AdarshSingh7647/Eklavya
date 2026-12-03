@@ -1,0 +1,22 @@
+{
+  "benchmark": "bright",
+  "subset": "leetcode",
+  "n_queries": 142,
+  "mrr": 0.2238,
+  "recall@1": 0.0847,
+  "precision@1": 0.1408,
+  "ndcg@1": 0.1408,
+  "perfect_recall@1": 0.0423,
+  "recall@5": 0.2029,
+  "precision@5": 0.069,
+  "ndcg@5": 0.1694,
+  "perfect_recall@5": 0.1338,
+  "recall@10": 0.2914,
+  "precision@10": 0.0507,
+  "ndcg@10": 0.2021,
+  "perfect_recall@10": 0.2183,
+  "recall@20": 0.3511,
+  "precision@20": 0.0324,
+  "ndcg@20": 0.221,
+  "perfect_recall@20": 0.2465
+}

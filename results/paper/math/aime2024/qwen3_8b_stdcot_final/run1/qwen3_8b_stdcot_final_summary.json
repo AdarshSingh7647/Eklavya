@@ -1,0 +1,14 @@
+{
+ "tag": "qwen3_8b_stdcot_final",
+ "n": 14,
+ "n_correct": 9,
+ "pass_at_1": 0.6428571428571429,
+ "boxed_rate": 1.0,
+ "pct_correct": 64.28571428571429,
+ "pct_wrong": 35.714285714285715,
+ "pct_wrong_format": 0.0,
+ "elapsed_s": 187.10237503051758,
+ "avg_time_per_query_s": 13.364455359322685,
+ "throughput_tok_per_s": 961.8103456497967,
+ "avg_reasoning_tokens": 12192.92857142857
+}

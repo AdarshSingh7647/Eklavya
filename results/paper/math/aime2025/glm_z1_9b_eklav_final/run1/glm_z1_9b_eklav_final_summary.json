@@ -1,0 +1,14 @@
+{
+ "tag": "glm_z1_9b_eklav_final",
+ "n": 30,
+ "n_correct": 13,
+ "pass_at_1": 0.43333333333333335,
+ "boxed_rate": 0.9333333333333333,
+ "pct_correct": 43.333333333333336,
+ "pct_wrong": 50.0,
+ "pct_wrong_format": 6.666666666666667,
+ "elapsed_s": 233.27276062965393,
+ "avg_time_per_query_s": 7.775758687655131,
+ "throughput_tok_per_s": 1311.2161024475708,
+ "avg_reasoning_tokens": 9718.433333333332
+}

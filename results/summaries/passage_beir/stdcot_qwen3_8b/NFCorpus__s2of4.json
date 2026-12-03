@@ -1,0 +1,22 @@
+{
+  "benchmark": "beir_rank1",
+  "subset": "NFCorpus__s2of4",
+  "n_queries": 81,
+  "mrr": 0.5663,
+  "recall@1": 0.0701,
+  "precision@1": 0.4568,
+  "ndcg@1": 0.4568,
+  "perfect_recall@1": 0.0247,
+  "recall@5": 0.1449,
+  "precision@5": 0.3012,
+  "ndcg@5": 0.373,
+  "perfect_recall@5": 0.037,
+  "recall@10": 0.1894,
+  "precision@10": 0.221,
+  "ndcg@10": 0.3291,
+  "perfect_recall@10": 0.0494,
+  "recall@20": 0.2341,
+  "precision@20": 0.1525,
+  "ndcg@20": 0.2945,
+  "perfect_recall@20": 0.0617
+}

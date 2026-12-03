@@ -1,0 +1,22 @@
+{
+  "benchmark": "bright",
+  "subset": "theoremqa_questions",
+  "n_queries": 194,
+  "mrr": 0.3213,
+  "recall@1": 0.1425,
+  "precision@1": 0.268,
+  "ndcg@1": 0.268,
+  "perfect_recall@1": 0.067,
+  "recall@5": 0.2807,
+  "precision@5": 0.1124,
+  "ndcg@5": 0.2653,
+  "perfect_recall@5": 0.1959,
+  "recall@10": 0.3116,
+  "precision@10": 0.0629,
+  "ndcg@10": 0.2774,
+  "perfect_recall@10": 0.232,
+  "recall@20": 0.3376,
+  "precision@20": 0.0343,
+  "ndcg@20": 0.2858,
+  "perfect_recall@20": 0.2629
+}

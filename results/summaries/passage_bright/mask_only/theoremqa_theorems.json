@@ -1,0 +1,5 @@
+{
+  "domain": "theoremqa_theorems",
+  "ndcg_at_10": 0.4143848689690579,
+  "n_queries": 76
+}

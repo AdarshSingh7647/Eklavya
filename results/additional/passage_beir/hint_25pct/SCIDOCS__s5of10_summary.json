@@ -1,0 +1,22 @@
+{
+  "benchmark": "beir_rank1",
+  "subset": "SCIDOCS__s5of10",
+  "n_queries": 100,
+  "mrr": 0.3409,
+  "recall@1": 0.045,
+  "precision@1": 0.22,
+  "ndcg@1": 0.22,
+  "perfect_recall@1": 0.0,
+  "recall@5": 0.151,
+  "precision@5": 0.148,
+  "ndcg@5": 0.1651,
+  "perfect_recall@5": 0.0,
+  "recall@10": 0.2177,
+  "precision@10": 0.105,
+  "ndcg@10": 0.2004,
+  "perfect_recall@10": 0.01,
+  "recall@20": 0.2832,
+  "precision@20": 0.0685,
+  "ndcg@20": 0.2282,
+  "perfect_recall@20": 0.05
+}

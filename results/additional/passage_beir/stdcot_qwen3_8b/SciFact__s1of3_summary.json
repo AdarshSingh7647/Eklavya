@@ -1,0 +1,22 @@
+{
+  "benchmark": "beir_rank1",
+  "subset": "SciFact__s1of3",
+  "n_queries": 100,
+  "mrr": 0.6868,
+  "recall@1": 0.5508,
+  "precision@1": 0.57,
+  "ndcg@1": 0.57,
+  "perfect_recall@1": 0.54,
+  "recall@5": 0.8267,
+  "precision@5": 0.182,
+  "ndcg@5": 0.7105,
+  "perfect_recall@5": 0.81,
+  "recall@10": 0.8967,
+  "precision@10": 0.099,
+  "ndcg@10": 0.7347,
+  "perfect_recall@10": 0.89,
+  "recall@20": 0.9417,
+  "precision@20": 0.0525,
+  "ndcg@20": 0.7468,
+  "perfect_recall@20": 0.93
+}

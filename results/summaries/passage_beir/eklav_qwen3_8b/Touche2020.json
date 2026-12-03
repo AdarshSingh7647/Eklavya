@@ -1,0 +1,22 @@
+{
+  "benchmark": "beir_rank1",
+  "subset": "Touche2020",
+  "n_queries": 49,
+  "mrr": 0.5907,
+  "recall@1": 0.0315,
+  "precision@1": 0.4694,
+  "ndcg@1": 0.4694,
+  "perfect_recall@1": 0.0,
+  "recall@5": 0.1094,
+  "precision@5": 0.2857,
+  "ndcg@5": 0.3153,
+  "perfect_recall@5": 0.0,
+  "recall@10": 0.1857,
+  "precision@10": 0.2551,
+  "ndcg@10": 0.2982,
+  "perfect_recall@10": 0.0204,
+  "recall@20": 0.296,
+  "precision@20": 0.2143,
+  "ndcg@20": 0.3064,
+  "perfect_recall@20": 0.0204
+}

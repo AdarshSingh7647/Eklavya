@@ -1,0 +1,14 @@
+{
+ "tag": "qwen3_4b_stdcot_final",
+ "n": 500,
+ "n_correct": 470,
+ "pass_at_1": 0.94,
+ "boxed_rate": 0.998,
+ "pct_correct": 94.0,
+ "pct_wrong": 5.8,
+ "pct_wrong_format": 0.2,
+ "elapsed_s": 440.17232942581177,
+ "avg_time_per_query_s": 0.8803446588516235,
+ "throughput_tok_per_s": 4176.98223420444,
+ "avg_reasoning_tokens": 3254.11
+}

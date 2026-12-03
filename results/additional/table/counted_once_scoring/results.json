@@ -1,0 +1,4110 @@
+{
+ "generated_utc": "2026-11-14T07:23:57Z",
+ "n_boot": 10000,
+ "seed": 0,
+ "skipped": [],
+ "groups": [
+  {
+   "source": "exp6c_reasoning_off/v1",
+   "source_dir": "<storage>",
+   "cap": 8192,
+   "dataset": "sqa",
+   "method": "EKLAV",
+   "model_tag": "eklav",
+   "n": 148,
+   "parse_failures": 2,
+   "ndcg10_harness": 70.2643143073737,
+   "ndcg10_dedup": 70.2643143073737,
+   "n_queries_ndcg_gt_1": 0,
+   "pct_queries_ndcg_gt_1": 0.0,
+   "max_ndcg10_harness": 1.0,
+   "max_ndcg10_dedup": 1.0,
+   "n_queries_with_repeated_id": 6,
+   "n_queries_repeated_id_in_top10": 0,
+   "mean_gain_from_dedup_on_changed_queries_x100": 0.0,
+   "n_queries_changed_by_dedup": 0,
+   "finish_reason_length": 2,
+   "validation_pass": true,
+   "validation": {
+    "n": 148,
+    "ndcg10_x100": 70.26431430737368,
+    "ndcg10_x100_2dp": 70.26,
+    "parse_failures": 2,
+    "stored_flag_mismatch": 0,
+    "stored_ranked_ids_mismatch": 0,
+    "empty_ranking_not_flagged_failed": 0,
+    "n_queries_ndcg_gt_1": 0,
+    "n_queries_repeated_id_in_top10": 0,
+    "ndcg10_dedup_x100": 70.26431430737368,
+    "pass": true
+   },
+   "files": [
+    {
+     "file": "sqa__eklav__shard0of1_preds.json",
+     "bytes": 226439,
+     "sha256": "bd9a56e5d24d5709a7562303e2dd97e9bb561ba8a710a1682c187394a6664bf5",
+     "n": 148
+    }
+   ]
+  },
+  {
+   "source": "exp6c_reasoning_off/v1",
+   "source_dir": "<storage>",
+   "cap": 8192,
+   "dataset": "sqa",
+   "method": "STD-CoT",
+   "model_tag": "stdcot",
+   "n": 148,
+   "parse_failures": 9,
+   "ndcg10_harness": 67.16440704781837,
+   "ndcg10_dedup": 67.16440704781837,
+   "n_queries_ndcg_gt_1": 0,
+   "pct_queries_ndcg_gt_1": 0.0,
+   "max_ndcg10_harness": 1.0,
+   "max_ndcg10_dedup": 1.0,
+   "n_queries_with_repeated_id": 1,
+   "n_queries_repeated_id_in_top10": 0,
+   "mean_gain_from_dedup_on_changed_queries_x100": 0.0,
+   "n_queries_changed_by_dedup": 0,
+   "finish_reason_length": 13,
+   "validation_pass": true,
+   "validation": {
+    "n": 148,
+    "ndcg10_x100": 67.16440704781837,
+    "ndcg10_x100_2dp": 67.16,
+    "parse_failures": 9,
+    "stored_flag_mismatch": 0,
+    "stored_ranked_ids_mismatch": 0,
+    "empty_ranking_not_flagged_failed": 1,
+    "n_queries_ndcg_gt_1": 0,
+    "n_queries_repeated_id_in_top10": 0,
+    "ndcg10_dedup_x100": 67.16440704781837,
+    "pass": true
+   },
+   "files": [
+    {
+     "file": "sqa__stdcot__shard0of1_preds.json",
+     "bytes": 1221990,
+     "sha256": "10452a5ba1f5dca0d6fb0e78315fa37b1685a52b2060945b27afb8e93635f44d",
+     "n": 148
+    }
+   ]
+  },
+  {
+   "source": "exp6c_reasoning_off/v1",
+   "source_dir": "<storage>",
+   "cap": 8192,
+   "dataset": "tabfact",
+   "method": "EKLAV",
+   "model_tag": "eklav",
+   "n": 15106,
+   "parse_failures": 68,
+   "ndcg10_harness": 64.0254665232733,
+   "ndcg10_dedup": 63.986632415164344,
+   "n_queries_ndcg_gt_1": 12,
+   "pct_queries_ndcg_gt_1": 0.07943863365550113,
+   "max_ndcg10_harness": 1.6401808463670287,
+   "max_ndcg10_dedup": 1.0,
+   "n_queries_with_repeated_id": 627,
+   "n_queries_repeated_id_in_top10": 93,
+   "mean_gain_from_dedup_on_changed_queries_x100": 15.854811813341751,
+   "n_queries_changed_by_dedup": 37,
+   "finish_reason_length": 64,
+   "validation_pass": true,
+   "validation": {
+    "n": 15106,
+    "ndcg10_x100": 64.0254665232733,
+    "ndcg10_x100_2dp": 64.03,
+    "parse_failures": 68,
+    "stored_flag_mismatch": 0,
+    "stored_ranked_ids_mismatch": 0,
+    "empty_ranking_not_flagged_failed": 12,
+    "n_queries_ndcg_gt_1": 12,
+    "n_queries_repeated_id_in_top10": 93,
+    "ndcg10_dedup_x100": 63.986632415164344,
+    "pass": true
+   },
+   "files": [
+    {
+     "file": "tabfact__eklav__shard0of3_preds.json",
+     "bytes": 8791421,
+     "sha256": "8a02052066325ac094cbf437f0d149fdd00a0e9ded33d814d00eb8c48550e4a7",
+     "n": 5036
+    },
+    {
+     "file": "tabfact__eklav__shard1of3_preds.json",
+     "bytes": 8735720,
+     "sha256": "3d4a9c1cd7c5feadad453d7798e7ae02e21bf428a7d3b9c8419ac3f49ed6c9a1",
+     "n": 5035
+    },
+    {
+     "file": "tabfact__eklav__shard2of3_preds.json",
+     "bytes": 8703142,
+     "sha256": "3a4192d6b7375b7146ee386b8c5072bade0e1d66ff81814cbb7ef43750caf60a",
+     "n": 5035
+    }
+   ]
+  },
+  {
+   "source": "exp6c_reasoning_off/v1",
+   "source_dir": "<storage>",
+   "cap": 8192,
+   "dataset": "tabfact",
+   "method": "STD-CoT",
+   "model_tag": "stdcot",
+   "n": 15106,
+   "parse_failures": 110,
+   "ndcg10_harness": 64.8180880161743,
+   "ndcg10_dedup": 64.78488087299917,
+   "n_queries_ndcg_gt_1": 15,
+   "pct_queries_ndcg_gt_1": 0.09929829206937639,
+   "max_ndcg10_harness": 1.5458765962855379,
+   "max_ndcg10_dedup": 1.0,
+   "n_queries_with_repeated_id": 148,
+   "n_queries_repeated_id_in_top10": 35,
+   "mean_gain_from_dedup_on_changed_queries_x100": 22.801232036526198,
+   "n_queries_changed_by_dedup": 22,
+   "finish_reason_length": 164,
+   "validation_pass": true,
+   "validation": {
+    "n": 15106,
+    "ndcg10_x100": 64.8180880161743,
+    "ndcg10_x100_2dp": 64.82,
+    "parse_failures": 110,
+    "stored_flag_mismatch": 0,
+    "stored_ranked_ids_mismatch": 0,
+    "empty_ranking_not_flagged_failed": 21,
+    "n_queries_ndcg_gt_1": 15,
+    "n_queries_repeated_id_in_top10": 35,
+    "ndcg10_dedup_x100": 64.78488087299917,
+    "pass": true
+   },
+   "files": [
+    {
+     "file": "tabfact__stdcot__shard0of4_preds.json",
+     "bytes": 26591647,
+     "sha256": "7d772540efb3a51fa55cde7c1e7aad157099a0ebae963bf49bf4023055a32bc6",
+     "n": 3777
+    },
+    {
+     "file": "tabfact__stdcot__shard1of4_preds.json",
+     "bytes": 26614765,
+     "sha256": "3e00f2559afd610816f29ddf59576367ea85d8714e53cb46dd0bc87ed3389932",
+     "n": 3777
+    },
+    {
+     "file": "tabfact__stdcot__shard2of4_preds.json",
+     "bytes": 26706051,
+     "sha256": "0c58e4dfad320f4fb2b3a8d386faebb3e7443685e67b3594f0de552eea61f232",
+     "n": 3776
+    },
+    {
+     "file": "tabfact__stdcot__shard3of4_preds.json",
+     "bytes": 26892005,
+     "sha256": "0d5cc5d790cce3798b9946905a2bc646326d02ef3395a68a3a60583253c137aa",
+     "n": 3776
+    }
+   ]
+  },
+  {
+   "source": "exp6c_reasoning_off/v1",
+   "source_dir": "<storage>",
+   "cap": 8192,
+   "dataset": "tatqa",
+   "method": "EKLAV",
+   "model_tag": "eklav",
+   "n": 362,
+   "parse_failures": 2,
+   "ndcg10_harness": 51.814209291501314,
+   "ndcg10_dedup": 51.72212826019377,
+   "n_queries_ndcg_gt_1": 1,
+   "pct_queries_ndcg_gt_1": 0.2762430939226519,
+   "max_ndcg10_harness": 1.3333333333333333,
+   "max_ndcg10_dedup": 1.0,
+   "n_queries_with_repeated_id": 13,
+   "n_queries_repeated_id_in_top10": 2,
+   "mean_gain_from_dedup_on_changed_queries_x100": 33.33333333333333,
+   "n_queries_changed_by_dedup": 1,
+   "finish_reason_length": 2,
+   "validation_pass": true,
+   "validation": {
+    "n": 362,
+    "ndcg10_x100": 51.814209291501314,
+    "ndcg10_x100_2dp": 51.81,
+    "parse_failures": 2,
+    "stored_flag_mismatch": 0,
+    "stored_ranked_ids_mismatch": 0,
+    "empty_ranking_not_flagged_failed": 0,
+    "n_queries_ndcg_gt_1": 1,
+    "n_queries_repeated_id_in_top10": 2,
+    "ndcg10_dedup_x100": 51.72212826019377,
+    "pass": true
+   },
+   "files": [
+    {
+     "file": "tatqa__eklav__shard0of1_preds.json",
+     "bytes": 578869,
+     "sha256": "5d50f87ad46f790a247ad340617f2ec03ae50e40a4f9041ee643967fae3b8390",
+     "n": 362
+    }
+   ]
+  },
+  {
+   "source": "exp6c_reasoning_off/v1",
+   "source_dir": "<storage>",
+   "cap": 8192,
+   "dataset": "tatqa",
+   "method": "STD-CoT",
+   "model_tag": "stdcot",
+   "n": 362,
+   "parse_failures": 1,
+   "ndcg10_harness": 50.52426994817677,
+   "ndcg10_dedup": 50.52426994817677,
+   "n_queries_ndcg_gt_1": 0,
+   "pct_queries_ndcg_gt_1": 0.0,
+   "max_ndcg10_harness": 1.0,
+   "max_ndcg10_dedup": 1.0,
+   "n_queries_with_repeated_id": 2,
+   "n_queries_repeated_id_in_top10": 1,
+   "mean_gain_from_dedup_on_changed_queries_x100": 0.0,
+   "n_queries_changed_by_dedup": 0,
+   "finish_reason_length": 2,
+   "validation_pass": true,
+   "validation": {
+    "n": 362,
+    "ndcg10_x100": 50.52426994817677,
+    "ndcg10_x100_2dp": 50.52,
+    "parse_failures": 1,
+    "stored_flag_mismatch": 0,
+    "stored_ranked_ids_mismatch": 0,
+    "empty_ranking_not_flagged_failed": 0,
+    "n_queries_ndcg_gt_1": 0,
+    "n_queries_repeated_id_in_top10": 1,
+    "ndcg10_dedup_x100": 50.52426994817677,
+    "pass": true
+   },
+   "files": [
+    {
+     "file": "tatqa__stdcot__shard0of1_preds.json",
+     "bytes": 2511396,
+     "sha256": "89470e325fc85375e702d86fd1324f042d5a961ac2190a8c72ddf59f6c54e9c6",
+     "n": 362
+    }
+   ]
+  },
+  {
+   "source": "exp6c_reasoning_off/v2",
+   "source_dir": "<storage>",
+   "cap": 8192,
+   "dataset": "tabfact",
+   "method": "EKLAV",
+   "model_tag": "eklav",
+   "n": 15106,
+   "parse_failures": 78,
+   "ndcg10_harness": 64.06261941594671,
+   "ndcg10_dedup": 64.00541508703638,
+   "n_queries_ndcg_gt_1": 19,
+   "pct_queries_ndcg_gt_1": 0.12577783662121012,
+   "max_ndcg10_harness": 1.5508095940041022,
+   "max_ndcg10_dedup": 1.0,
+   "n_queries_with_repeated_id": 716,
+   "n_queries_repeated_id_in_top10": 108,
+   "mean_gain_from_dedup_on_changed_queries_x100": 18.002679010825048,
+   "n_queries_changed_by_dedup": 48,
+   "finish_reason_length": 78,
+   "validation_pass": true,
+   "validation": {
+    "n": 15106,
+    "ndcg10_x100": 64.06261941594671,
+    "ndcg10_x100_2dp": 64.06,
+    "parse_failures": 78,
+    "stored_flag_mismatch": 0,
+    "stored_ranked_ids_mismatch": 0,
+    "empty_ranking_not_flagged_failed": 10,
+    "n_queries_ndcg_gt_1": 19,
+    "n_queries_repeated_id_in_top10": 108,
+    "ndcg10_dedup_x100": 64.00541508703638,
+    "pass": true
+   },
+   "files": [
+    {
+     "file": "tabfact__eklav__shard0of3_preds.json",
+     "bytes": 8802481,
+     "sha256": "e5e36f3fce04e61294fecb3c86a33c77d05ab730a446c522d27f5832b57783b0",
+     "n": 5036
+    },
+    {
+     "file": "tabfact__eklav__shard1of3_preds.json",
+     "bytes": 8811432,
+     "sha256": "2fbaf065bafcab8cfbdbefef9938981ca097e9a3eb3ee538945e45acd8141279",
+     "n": 5035
+    },
+    {
+     "file": "tabfact__eklav__shard2of3_preds.json",
+     "bytes": 8841625,
+     "sha256": "c2b428d6260b8cdb22f56936062a5787acae066446416a16af1f935164d20bd6",
+     "n": 5035
+    }
+   ]
+  },
+  {
+   "source": "exp6c_reasoning_off/v2",
+   "source_dir": "<storage>",
+   "cap": 8192,
+   "dataset": "tabfact",
+   "method": "STD-CoT",
+   "model_tag": "stdcot",
+   "n": 15106,
+   "parse_failures": 127,
+   "ndcg10_harness": 64.66017511973735,
+   "ndcg10_dedup": 64.62574405511108,
+   "n_queries_ndcg_gt_1": 12,
+   "pct_queries_ndcg_gt_1": 0.07943863365550113,
+   "max_ndcg10_harness": 1.5706417189553201,
+   "max_ndcg10_dedup": 1.0,
+   "n_queries_with_repeated_id": 145,
+   "n_queries_repeated_id_in_top10": 36,
+   "mean_gain_from_dedup_on_changed_queries_x100": 20.00444854785713,
+   "n_queries_changed_by_dedup": 26,
+   "finish_reason_length": 172,
+   "validation_pass": true,
+   "validation": {
+    "n": 15106,
+    "ndcg10_x100": 64.66017511973735,
+    "ndcg10_x100_2dp": 64.66,
+    "parse_failures": 127,
+    "stored_flag_mismatch": 0,
+    "stored_ranked_ids_mismatch": 0,
+    "empty_ranking_not_flagged_failed": 24,
+    "n_queries_ndcg_gt_1": 12,
+    "n_queries_repeated_id_in_top10": 36,
+    "ndcg10_dedup_x100": 64.62574405511108,
+    "pass": true
+   },
+   "files": [
+    {
+     "file": "tabfact__stdcot__shard0of4_preds.json",
+     "bytes": 26449846,
+     "sha256": "a429345bc8c0e5043e960903e67c997171e131093a4a267dd96abebe2220d6d1",
+     "n": 3777
+    },
+    {
+     "file": "tabfact__stdcot__shard1of4_preds.json",
+     "bytes": 26579011,
+     "sha256": "0483e2ff13203ff0c14ca6c15dbfcb890765f5f6d2aea98c7104d49a0c434e5b",
+     "n": 3777
+    },
+    {
+     "file": "tabfact__stdcot__shard2of4_preds.json",
+     "bytes": 26869776,
+     "sha256": "9a4f53553a32fac50835400e8b2ba1f585e9a5dd90ccf4d8764b594c47328a86",
+     "n": 3776
+    },
+    {
+     "file": "tabfact__stdcot__shard3of4_preds.json",
+     "bytes": 26866645,
+     "sha256": "3ef4e5c8869d8ac728fe6220f12fe0a7cf4126c873e5c6e1456f692b35f0f92d",
+     "n": 3776
+    }
+   ]
+  },
+  {
+   "source": "exp7a_16k/v1",
+   "source_dir": "<storage>",
+   "cap": 16384,
+   "dataset": "fetaqa",
+   "method": "EKLAV",
+   "model_tag": "eklav",
+   "n": 2003,
+   "parse_failures": 0,
+   "ndcg10_harness": 92.51485295885622,
+   "ndcg10_dedup": 92.51485295885622,
+   "n_queries_ndcg_gt_1": 0,
+   "pct_queries_ndcg_gt_1": 0.0,
+   "max_ndcg10_harness": 1.0,
+   "max_ndcg10_dedup": 1.0,
+   "n_queries_with_repeated_id": 8,
+   "n_queries_repeated_id_in_top10": 1,
+   "mean_gain_from_dedup_on_changed_queries_x100": 0.0,
+   "n_queries_changed_by_dedup": 0,
+   "finish_reason_length": 0,
+   "validation_pass": true,
+   "validation": {
+    "n": 2003,
+    "ndcg10_x100": 92.51485295885622,
+    "ndcg10_x100_2dp": 92.51,
+    "parse_failures": 0,
+    "stored_flag_mismatch": 0,
+    "stored_ranked_ids_mismatch": 0,
+    "empty_ranking_not_flagged_failed": 3,
+    "n_queries_ndcg_gt_1": 0,
+    "n_queries_repeated_id_in_top10": 1,
+    "ndcg10_dedup_x100": 92.51485295885622,
+    "pass": true
+   },
+   "files": [
+    {
+     "file": "fetaqa__eklav__shard0of2_preds.json",
+     "bytes": 11846652,
+     "sha256": "5f66ba22f574c96b027748ad730e6cbd949d06c985e30858cd42472043217432",
+     "n": 1002
+    },
+    {
+     "file": "fetaqa__eklav__shard1of2_preds.json",
+     "bytes": 12182143,
+     "sha256": "63beffde25b5cfd0a9e81f19f10bccfdd107d2196e9256853881694706906b55",
+     "n": 1001
+    }
+   ]
+  },
+  {
+   "source": "exp7a_16k/v1",
+   "source_dir": "<storage>",
+   "cap": 16384,
+   "dataset": "fetaqa",
+   "method": "STD-CoT",
+   "model_tag": "stdcot",
+   "n": 2003,
+   "parse_failures": 2,
+   "ndcg10_harness": 92.77197076377756,
+   "ndcg10_dedup": 92.73975548602289,
+   "n_queries_ndcg_gt_1": 2,
+   "pct_queries_ndcg_gt_1": 0.0998502246630055,
+   "max_ndcg10_harness": 1.3562071871080221,
+   "max_ndcg10_dedup": 1.0,
+   "n_queries_with_repeated_id": 16,
+   "n_queries_repeated_id_in_top10": 3,
+   "mean_gain_from_dedup_on_changed_queries_x100": 32.2636006712955,
+   "n_queries_changed_by_dedup": 2,
+   "finish_reason_length": 2,
+   "validation_pass": true,
+   "validation": {
+    "n": 2003,
+    "ndcg10_x100": 92.77197076377756,
+    "ndcg10_x100_2dp": 92.77,
+    "parse_failures": 2,
+    "stored_flag_mismatch": 0,
+    "stored_ranked_ids_mismatch": 0,
+    "empty_ranking_not_flagged_failed": 3,
+    "n_queries_ndcg_gt_1": 2,
+    "n_queries_repeated_id_in_top10": 3,
+    "ndcg10_dedup_x100": 92.73975548602289,
+    "pass": true
+   },
+   "files": [
+    {
+     "file": "fetaqa__stdcot__shard0of3_preds.json",
+     "bytes": 12102472,
+     "sha256": "c7d561bbe52dd041884f75f9915864b07894ca554f4071d6082a7cf1a51e68e0",
+     "n": 668
+    },
+    {
+     "file": "fetaqa__stdcot__shard1of3_preds.json",
+     "bytes": 11892116,
+     "sha256": "ce8e487c5e6c6340ca222ba08226e0fcba6b2e611b8b991546194cb3cda83b69",
+     "n": 668
+    },
+    {
+     "file": "fetaqa__stdcot__shard2of3_preds.json",
+     "bytes": 11363674,
+     "sha256": "aa63c910acba72a4797c9392598970a03c1773de69bbbe4f841baeeaea903e81",
+     "n": 667
+    }
+   ]
+  },
+  {
+   "source": "exp7a_16k/v1",
+   "source_dir": "<storage>",
+   "cap": 16384,
+   "dataset": "openwikitables",
+   "method": "EKLAV",
+   "model_tag": "eklav",
+   "n": 6602,
+   "parse_failures": 4,
+   "ndcg10_harness": 94.6181680578299,
+   "ndcg10_dedup": 94.58487185506114,
+   "n_queries_ndcg_gt_1": 6,
+   "pct_queries_ndcg_gt_1": 0.09088155104513784,
+   "max_ndcg10_harness": 1.9055596987675978,
+   "max_ndcg10_dedup": 1.0,
+   "n_queries_with_repeated_id": 62,
+   "n_queries_repeated_id_in_top10": 19,
+   "mean_gain_from_dedup_on_changed_queries_x100": 36.63692177991019,
+   "n_queries_changed_by_dedup": 6,
+   "finish_reason_length": 4,
+   "validation_pass": true,
+   "validation": {
+    "n": 6602,
+    "ndcg10_x100": 94.6181680578299,
+    "ndcg10_x100_2dp": 94.62,
+    "parse_failures": 4,
+    "stored_flag_mismatch": 0,
+    "stored_ranked_ids_mismatch": 0,
+    "empty_ranking_not_flagged_failed": 1,
+    "n_queries_ndcg_gt_1": 6,
+    "n_queries_repeated_id_in_top10": 19,
+    "ndcg10_dedup_x100": 94.58487185506114,
+    "pass": true
+   },
+   "files": [
+    {
+     "file": "openwikitables__eklav__shard0of3_preds.json",
+     "bytes": 33420706,
+     "sha256": "ab1f2c755d98db3701c33af75777873e7cae4b41da8433258da8eb868e799ce9",
+     "n": 2201
+    },
+    {
+     "file": "openwikitables__eklav__shard1of3_preds.json",
+     "bytes": 32817581,
+     "sha256": "58b70372effa6efccb64a07ad88d9311c35ef7456046dc1e8daf075b03f6e689",
+     "n": 2201
+    },
+    {
+     "file": "openwikitables__eklav__shard2of3_preds.json",
+     "bytes": 33493590,
+     "sha256": "538928e614a816f81d1c19dde5cad879412bea29d9913bd0da5d129ce731a58d",
+     "n": 2200
+    }
+   ]
+  },
+  {
+   "source": "exp7a_16k/v1",
+   "source_dir": "<storage>",
+   "cap": 16384,
+   "dataset": "openwikitables",
+   "method": "STD-CoT",
+   "model_tag": "stdcot",
+   "n": 6602,
+   "parse_failures": 19,
+   "ndcg10_harness": 95.14364428362467,
+   "ndcg10_dedup": 95.12129774367396,
+   "n_queries_ndcg_gt_1": 4,
+   "pct_queries_ndcg_gt_1": 0.060587700696758555,
+   "max_ndcg10_harness": 1.3868528072345416,
+   "max_ndcg10_dedup": 1.0,
+   "n_queries_with_repeated_id": 79,
+   "n_queries_repeated_id_in_top10": 13,
+   "mean_gain_from_dedup_on_changed_queries_x100": 29.50637135090676,
+   "n_queries_changed_by_dedup": 5,
+   "finish_reason_length": 24,
+   "validation_pass": true,
+   "validation": {
+    "n": 6602,
+    "ndcg10_x100": 95.14364428362467,
+    "ndcg10_x100_2dp": 95.14,
+    "parse_failures": 19,
+    "stored_flag_mismatch": 0,
+    "stored_ranked_ids_mismatch": 0,
+    "empty_ranking_not_flagged_failed": 3,
+    "n_queries_ndcg_gt_1": 4,
+    "n_queries_repeated_id_in_top10": 13,
+    "ndcg10_dedup_x100": 95.12129774367396,
+    "pass": true
+   },
+   "files": [
+    {
+     "file": "openwikitables__stdcot__shard0of5_preds.json",
+     "bytes": 26868451,
+     "sha256": "f8d5b85ce9f4377bd6ebc6b4795ef633c1f9a9eb742cf383bcadaa157a889a07",
+     "n": 1321
+    },
+    {
+     "file": "openwikitables__stdcot__shard1of5_preds.json",
+     "bytes": 27183324,
+     "sha256": "a6762dd043f24e5c8608c1047a37a8929d67efaf93a0fd6e53c838ddf02c1295",
+     "n": 1321
+    },
+    {
+     "file": "openwikitables__stdcot__shard2of5_preds.json",
+     "bytes": 27543242,
+     "sha256": "0804a9e6304552fc574915003f09b0b2b179d979c685a0abf7da1107cf46f5fb",
+     "n": 1320
+    },
+    {
+     "file": "openwikitables__stdcot__shard3of5_preds.json",
+     "bytes": 27140939,
+     "sha256": "4c38df6cb5e05d52343d4dde3bb07c111be16c4f8415a699ab51e4bc76d8109c",
+     "n": 1320
+    },
+    {
+     "file": "openwikitables__stdcot__shard4of5_preds.json",
+     "bytes": 26526697,
+     "sha256": "5ce664e9b2c21a15e14ae26e93694dc05eac927eaff218e00c9561095b11e8a5",
+     "n": 1320
+    }
+   ]
+  },
+  {
+   "source": "exp7a_16k/v1",
+   "source_dir": "<storage>",
+   "cap": 16384,
+   "dataset": "ottqa_small",
+   "method": "EKLAV",
+   "model_tag": "eklav",
+   "n": 2214,
+   "parse_failures": 1,
+   "ndcg10_harness": 90.81398216947133,
+   "ndcg10_dedup": 90.80038551203394,
+   "n_queries_ndcg_gt_1": 1,
+   "pct_queries_ndcg_gt_1": 0.045167118337850046,
+   "max_ndcg10_harness": 1.3010299956639813,
+   "max_ndcg10_dedup": 1.0,
+   "n_queries_with_repeated_id": 27,
+   "n_queries_repeated_id_in_top10": 3,
+   "mean_gain_from_dedup_on_changed_queries_x100": 30.102999566398125,
+   "n_queries_changed_by_dedup": 1,
+   "finish_reason_length": 1,
+   "validation_pass": true,
+   "validation": {
+    "n": 2214,
+    "ndcg10_x100": 90.81398216947133,
+    "ndcg10_x100_2dp": 90.81,
+    "parse_failures": 1,
+    "stored_flag_mismatch": 0,
+    "stored_ranked_ids_mismatch": 0,
+    "empty_ranking_not_flagged_failed": 8,
+    "n_queries_ndcg_gt_1": 1,
+    "n_queries_repeated_id_in_top10": 3,
+    "ndcg10_dedup_x100": 90.80038551203393,
+    "pass": true
+   },
+   "files": [
+    {
+     "file": "ottqa_small__eklav__shard0of2_preds.json",
+     "bytes": 17288380,
+     "sha256": "00f60edc7072b8e23349369fdf77aec2482aaff0580fd1458ebad3ae6655673f",
+     "n": 1107
+    },
+    {
+     "file": "ottqa_small__eklav__shard1of2_preds.json",
+     "bytes": 17118514,
+     "sha256": "418fe63519d100dad45746f0bc011ef2e16681c4518dfa270925c310d509ac77",
+     "n": 1107
+    }
+   ]
+  },
+  {
+   "source": "exp7a_16k/v1",
+   "source_dir": "<storage>",
+   "cap": 16384,
+   "dataset": "ottqa_small",
+   "method": "STD-CoT",
+   "model_tag": "stdcot",
+   "n": 2214,
+   "parse_failures": 11,
+   "ndcg10_harness": 90.86192001401233,
+   "ndcg10_dedup": 90.83461514937349,
+   "n_queries_ndcg_gt_1": 2,
+   "pct_queries_ndcg_gt_1": 0.09033423667570009,
+   "max_ndcg10_harness": 1.3333333333333333,
+   "max_ndcg10_dedup": 1.0,
+   "n_queries_with_repeated_id": 58,
+   "n_queries_repeated_id_in_top10": 8,
+   "mean_gain_from_dedup_on_changed_queries_x100": 20.150990103453893,
+   "n_queries_changed_by_dedup": 3,
+   "finish_reason_length": 14,
+   "validation_pass": true,
+   "validation": {
+    "n": 2214,
+    "ndcg10_x100": 90.86192001401233,
+    "ndcg10_x100_2dp": 90.86,
+    "parse_failures": 11,
+    "stored_flag_mismatch": 0,
+    "stored_ranked_ids_mismatch": 0,
+    "empty_ranking_not_flagged_failed": 5,
+    "n_queries_ndcg_gt_1": 2,
+    "n_queries_repeated_id_in_top10": 8,
+    "ndcg10_dedup_x100": 90.83461514937349,
+    "pass": true
+   },
+   "files": [
+    {
+     "file": "ottqa_small__stdcot__shard0of3_preds.json",
+     "bytes": 15564564,
+     "sha256": "63ab238db26974890311639d8d80104dd5af35987ca8fce521f2a0a47fa49791",
+     "n": 738
+    },
+    {
+     "file": "ottqa_small__stdcot__shard1of3_preds.json",
+     "bytes": 15895845,
+     "sha256": "b7855528a7065ad3046b6ca45d86dbab7ad30cba03c8feb3123ea86daee02eb7",
+     "n": 738
+    },
+    {
+     "file": "ottqa_small__stdcot__shard2of3_preds.json",
+     "bytes": 15173377,
+     "sha256": "5823962ff2169473d6aca80d1bb21ddc1c183eb8a796c57059d49987d551567d",
+     "n": 738
+    }
+   ]
+  },
+  {
+   "source": "exp7a_16k/v2",
+   "source_dir": "<storage>",
+   "cap": 16384,
+   "dataset": "fetaqa",
+   "method": "EKLAV",
+   "model_tag": "eklav",
+   "n": 2003,
+   "parse_failures": 1,
+   "ndcg10_harness": 92.36760694166401,
+   "ndcg10_dedup": 92.36760694166401,
+   "n_queries_ndcg_gt_1": 0,
+   "pct_queries_ndcg_gt_1": 0.0,
+   "max_ndcg10_harness": 1.0,
+   "max_ndcg10_dedup": 1.0,
+   "n_queries_with_repeated_id": 9,
+   "n_queries_repeated_id_in_top10": 0,
+   "mean_gain_from_dedup_on_changed_queries_x100": 0.0,
+   "n_queries_changed_by_dedup": 0,
+   "finish_reason_length": 1,
+   "validation_pass": true,
+   "validation": {
+    "n": 2003,
+    "ndcg10_x100": 92.367606941664,
+    "ndcg10_x100_2dp": 92.37,
+    "parse_failures": 1,
+    "stored_flag_mismatch": 0,
+    "stored_ranked_ids_mismatch": 0,
+    "empty_ranking_not_flagged_failed": 3,
+    "n_queries_ndcg_gt_1": 0,
+    "n_queries_repeated_id_in_top10": 0,
+    "ndcg10_dedup_x100": 92.367606941664,
+    "pass": true
+   },
+   "files": [
+    {
+     "file": "fetaqa__eklav__shard0of2_preds.json",
+     "bytes": 12142297,
+     "sha256": "06004a7fb00228f5576df08e66b7d9582cd506c264150acf33acb163973a147a",
+     "n": 1002
+    },
+    {
+     "file": "fetaqa__eklav__shard1of2_preds.json",
+     "bytes": 12347672,
+     "sha256": "ac6fa051b674021039a9ed1876920c8d29f7f0d45898384ed1e8eabf946fcfa3",
+     "n": 1001
+    }
+   ]
+  },
+  {
+   "source": "exp7a_16k/v2",
+   "source_dir": "<storage>",
+   "cap": 16384,
+   "dataset": "fetaqa",
+   "method": "STD-CoT",
+   "model_tag": "stdcot",
+   "n": 2003,
+   "parse_failures": 4,
+   "ndcg10_harness": 92.42125358913569,
+   "ndcg10_dedup": 92.35469568517541,
+   "n_queries_ndcg_gt_1": 3,
+   "pct_queries_ndcg_gt_1": 0.14977533699450823,
+   "max_ndcg10_harness": 1.3868528072345416,
+   "max_ndcg10_dedup": 1.0,
+   "n_queries_with_repeated_id": 15,
+   "n_queries_repeated_id_in_top10": 5,
+   "mean_gain_from_dedup_on_changed_queries_x100": 44.43849387748109,
+   "n_queries_changed_by_dedup": 3,
+   "finish_reason_length": 6,
+   "validation_pass": true,
+   "validation": {
+    "n": 2003,
+    "ndcg10_x100": 92.42125358913569,
+    "ndcg10_x100_2dp": 92.42,
+    "parse_failures": 4,
+    "stored_flag_mismatch": 0,
+    "stored_ranked_ids_mismatch": 0,
+    "empty_ranking_not_flagged_failed": 2,
+    "n_queries_ndcg_gt_1": 3,
+    "n_queries_repeated_id_in_top10": 5,
+    "ndcg10_dedup_x100": 92.35469568517541,
+    "pass": true
+   },
+   "files": [
+    {
+     "file": "fetaqa__stdcot__shard0of3_preds.json",
+     "bytes": 11750923,
+     "sha256": "3b73803e92879444cabbdbc5ca0f4ef55bb165477e25655beaaf2133cbc7c0ea",
+     "n": 668
+    },
+    {
+     "file": "fetaqa__stdcot__shard1of3_preds.json",
+     "bytes": 11797550,
+     "sha256": "95fd6b1192dfa50a594f2e4692975a918a9debec9cc4d6586f846b32a410ea29",
+     "n": 668
+    },
+    {
+     "file": "fetaqa__stdcot__shard2of3_preds.json",
+     "bytes": 12082326,
+     "sha256": "a2c66b6376d8ab7bc822bbc47203a7ce6f5e6662effff78a2921f1d31aec6b90",
+     "n": 667
+    }
+   ]
+  },
+  {
+   "source": "exp7a_16k/v2",
+   "source_dir": "<storage>",
+   "cap": 16384,
+   "dataset": "openwikitables",
+   "method": "EKLAV",
+   "model_tag": "eklav",
+   "n": 6602,
+   "parse_failures": 4,
+   "ndcg10_harness": 94.71328095001513,
+   "ndcg10_dedup": 94.7030428761958,
+   "n_queries_ndcg_gt_1": 2,
+   "pct_queries_ndcg_gt_1": 0.030293850348379277,
+   "max_ndcg10_harness": 1.3868528072345416,
+   "max_ndcg10_dedup": 1.0,
+   "n_queries_with_repeated_id": 45,
+   "n_queries_repeated_id_in_top10": 7,
+   "mean_gain_from_dedup_on_changed_queries_x100": 33.79588167762147,
+   "n_queries_changed_by_dedup": 2,
+   "finish_reason_length": 4,
+   "validation_pass": true,
+   "validation": {
+    "n": 6602,
+    "ndcg10_x100": 94.71328095001513,
+    "ndcg10_x100_2dp": 94.71,
+    "parse_failures": 4,
+    "stored_flag_mismatch": 0,
+    "stored_ranked_ids_mismatch": 0,
+    "empty_ranking_not_flagged_failed": 1,
+    "n_queries_ndcg_gt_1": 2,
+    "n_queries_repeated_id_in_top10": 7,
+    "ndcg10_dedup_x100": 94.7030428761958,
+    "pass": true
+   },
+   "files": [
+    {
+     "file": "openwikitables__eklav__shard0of3_preds.json",
+     "bytes": 33598662,
+     "sha256": "d0706df6672bbcd89777156199062dc1fe533db94663508b4febfeef7f75e1c5",
+     "n": 2201
+    },
+    {
+     "file": "openwikitables__eklav__shard1of3_preds.json",
+     "bytes": 32425491,
+     "sha256": "db464b66b0d002bbd4eb04e3c7e214949f6f313d88b34a9e2b443618eeb8d58e",
+     "n": 2201
+    },
+    {
+     "file": "openwikitables__eklav__shard2of3_preds.json",
+     "bytes": 32692797,
+     "sha256": "f7951b4d0d36579e942fff0aed62f9d3381c9c6468fc964fa372f5bea847e4fe",
+     "n": 2200
+    }
+   ]
+  },
+  {
+   "source": "exp7a_16k/v2",
+   "source_dir": "<storage>",
+   "cap": 16384,
+   "dataset": "openwikitables",
+   "method": "STD-CoT",
+   "model_tag": "stdcot",
+   "n": 6602,
+   "parse_failures": 20,
+   "ndcg10_harness": 95.07650763442618,
+   "ndcg10_dedup": 95.0317670710759,
+   "n_queries_ndcg_gt_1": 7,
+   "pct_queries_ndcg_gt_1": 0.10602847621932747,
+   "max_ndcg10_harness": 1.501265835341887,
+   "max_ndcg10_dedup": 1.0,
+   "n_queries_with_repeated_id": 78,
+   "n_queries_repeated_id_in_top10": 20,
+   "mean_gain_from_dedup_on_changed_queries_x100": 32.81968880428252,
+   "n_queries_changed_by_dedup": 9,
+   "finish_reason_length": 20,
+   "validation_pass": true,
+   "validation": {
+    "n": 6602,
+    "ndcg10_x100": 95.07650763442618,
+    "ndcg10_x100_2dp": 95.08,
+    "parse_failures": 20,
+    "stored_flag_mismatch": 0,
+    "stored_ranked_ids_mismatch": 0,
+    "empty_ranking_not_flagged_failed": 1,
+    "n_queries_ndcg_gt_1": 7,
+    "n_queries_repeated_id_in_top10": 20,
+    "ndcg10_dedup_x100": 95.0317670710759,
+    "pass": true
+   },
+   "files": [
+    {
+     "file": "openwikitables__stdcot__shard0of5_preds.json",
+     "bytes": 27116304,
+     "sha256": "506c4737a94ecee4ed08ccf38ce887ec229f82b74de75b234305d380487421b0",
+     "n": 1321
+    },
+    {
+     "file": "openwikitables__stdcot__shard1of5_preds.json",
+     "bytes": 26973205,
+     "sha256": "3cb32a37a7c567bb7355596a01f6f60b8fd8722ed705c1d4b39351193ea9cb58",
+     "n": 1321
+    },
+    {
+     "file": "openwikitables__stdcot__shard2of5_preds.json",
+     "bytes": 27474775,
+     "sha256": "babd2f005446b1a305b42b2b5da630ed40b5d650772c869b294b65fa897eee52",
+     "n": 1320
+    },
+    {
+     "file": "openwikitables__stdcot__shard3of5_preds.json",
+     "bytes": 27488084,
+     "sha256": "fe8d8a98fd47249623e547095aff04724130e86a5a3bfc158e7b6ec83cd9dbb4",
+     "n": 1320
+    },
+    {
+     "file": "openwikitables__stdcot__shard4of5_preds.json",
+     "bytes": 27438424,
+     "sha256": "b604d99936f8dfea8765d11deea9e6e13131880a4ede61c951d068227e24f9a9",
+     "n": 1320
+    }
+   ]
+  },
+  {
+   "source": "exp7a_16k/v2",
+   "source_dir": "<storage>",
+   "cap": 16384,
+   "dataset": "ottqa_small",
+   "method": "EKLAV",
+   "model_tag": "eklav",
+   "n": 2214,
+   "parse_failures": 0,
+   "ndcg10_harness": 91.29327654872512,
+   "ndcg10_dedup": 91.25010891128225,
+   "n_queries_ndcg_gt_1": 2,
+   "pct_queries_ndcg_gt_1": 0.09033423667570009,
+   "max_ndcg10_harness": 1.3333333333333333,
+   "max_ndcg10_dedup": 1.0,
+   "n_queries_with_repeated_id": 32,
+   "n_queries_repeated_id_in_top10": 3,
+   "mean_gain_from_dedup_on_changed_queries_x100": 31.857716432818478,
+   "n_queries_changed_by_dedup": 3,
+   "finish_reason_length": 0,
+   "validation_pass": true,
+   "validation": {
+    "n": 2214,
+    "ndcg10_x100": 91.2932765487251,
+    "ndcg10_x100_2dp": 91.29,
+    "parse_failures": 0,
+    "stored_flag_mismatch": 0,
+    "stored_ranked_ids_mismatch": 0,
+    "empty_ranking_not_flagged_failed": 9,
+    "n_queries_ndcg_gt_1": 2,
+    "n_queries_repeated_id_in_top10": 3,
+    "ndcg10_dedup_x100": 91.25010891128227,
+    "pass": true
+   },
+   "files": [
+    {
+     "file": "ottqa_small__eklav__shard0of2_preds.json",
+     "bytes": 17225993,
+     "sha256": "0a72d430de660a7fb047e8bffa9e248835883188615252b1c0ce050857dfc93d",
+     "n": 1107
+    },
+    {
+     "file": "ottqa_small__eklav__shard1of2_preds.json",
+     "bytes": 17061687,
+     "sha256": "71a3254c3d9a2eb91fb86ddd035977447d0679c748c215529e32d01a5fd9dd27",
+     "n": 1107
+    }
+   ]
+  },
+  {
+   "source": "exp7a_16k/v2",
+   "source_dir": "<storage>",
+   "cap": 16384,
+   "dataset": "ottqa_small",
+   "method": "STD-CoT",
+   "model_tag": "stdcot",
+   "n": 2214,
+   "parse_failures": 8,
+   "ndcg10_harness": 91.12926021356735,
+   "ndcg10_dedup": 91.05877288928325,
+   "n_queries_ndcg_gt_1": 4,
+   "pct_queries_ndcg_gt_1": 0.18066847335140018,
+   "max_ndcg10_harness": 1.3868528072345416,
+   "max_ndcg10_dedup": 1.0,
+   "n_queries_with_repeated_id": 56,
+   "n_queries_repeated_id_in_top10": 8,
+   "mean_gain_from_dedup_on_changed_queries_x100": 39.01473399126246,
+   "n_queries_changed_by_dedup": 4,
+   "finish_reason_length": 9,
+   "validation_pass": true,
+   "validation": {
+    "n": 2214,
+    "ndcg10_x100": 91.12926021356735,
+    "ndcg10_x100_2dp": 91.13,
+    "parse_failures": 8,
+    "stored_flag_mismatch": 0,
+    "stored_ranked_ids_mismatch": 0,
+    "empty_ranking_not_flagged_failed": 2,
+    "n_queries_ndcg_gt_1": 4,
+    "n_queries_repeated_id_in_top10": 8,
+    "ndcg10_dedup_x100": 91.05877288928325,
+    "pass": true
+   },
+   "files": [
+    {
+     "file": "ottqa_small__stdcot__shard0of3_preds.json",
+     "bytes": 15737549,
+     "sha256": "f873e0bfe0e432f6e9841d13b4ec682666db68c8842cee93cac8beaaea8ce419",
+     "n": 738
+    },
+    {
+     "file": "ottqa_small__stdcot__shard1of3_preds.json",
+     "bytes": 15735189,
+     "sha256": "e043d4d671ab807b5179d133214a07a7b977586fe912f8b4d026551a5645e212",
+     "n": 738
+    },
+    {
+     "file": "ottqa_small__stdcot__shard2of3_preds.json",
+     "bytes": 15654849,
+     "sha256": "55d261bc2923b204ae93f3dfc137b9f7a73d8afa2a83104b85b8465e8b6f59dd",
+     "n": 738
+    }
+   ]
+  },
+  {
+   "source": "exp7a_16k/v3",
+   "source_dir": "<storage>",
+   "cap": 16384,
+   "dataset": "fetaqa",
+   "method": "EKLAV",
+   "model_tag": "eklav",
+   "n": 2003,
+   "parse_failures": 0,
+   "ndcg10_harness": 92.6007986370933,
+   "ndcg10_dedup": 92.6007986370933,
+   "n_queries_ndcg_gt_1": 0,
+   "pct_queries_ndcg_gt_1": 0.0,
+   "max_ndcg10_harness": 1.0,
+   "max_ndcg10_dedup": 1.0,
+   "n_queries_with_repeated_id": 11,
+   "n_queries_repeated_id_in_top10": 2,
+   "mean_gain_from_dedup_on_changed_queries_x100": 0.0,
+   "n_queries_changed_by_dedup": 0,
+   "finish_reason_length": 0,
+   "validation_pass": true,
+   "validation": {
+    "n": 2003,
+    "ndcg10_x100": 92.6007986370933,
+    "ndcg10_x100_2dp": 92.6,
+    "parse_failures": 0,
+    "stored_flag_mismatch": 0,
+    "stored_ranked_ids_mismatch": 0,
+    "empty_ranking_not_flagged_failed": 4,
+    "n_queries_ndcg_gt_1": 0,
+    "n_queries_repeated_id_in_top10": 2,
+    "ndcg10_dedup_x100": 92.6007986370933,
+    "pass": true
+   },
+   "files": [
+    {
+     "file": "fetaqa__eklav__shard0of2_preds.json",
+     "bytes": 12021544,
+     "sha256": "a7bf57e48983947a24cf0eacdbcaf59d423e88f4d71e2a48a301662fd9f37037",
+     "n": 1002
+    },
+    {
+     "file": "fetaqa__eklav__shard1of2_preds.json",
+     "bytes": 12327983,
+     "sha256": "76450a16eb35bc46238db33d9d892e6dfbcd7691595a59d0bce45c090943a6ba",
+     "n": 1001
+    }
+   ]
+  },
+  {
+   "source": "exp7a_16k/v3",
+   "source_dir": "<storage>",
+   "cap": 16384,
+   "dataset": "openwikitables",
+   "method": "EKLAV",
+   "model_tag": "eklav",
+   "n": 6602,
+   "parse_failures": 2,
+   "ndcg10_harness": 94.70469092328108,
+   "ndcg10_dedup": 94.69991260039731,
+   "n_queries_ndcg_gt_1": 0,
+   "pct_queries_ndcg_gt_1": 0.0,
+   "max_ndcg10_harness": 1.0,
+   "max_ndcg10_dedup": 1.0,
+   "n_queries_with_repeated_id": 43,
+   "n_queries_repeated_id_in_top10": 10,
+   "mean_gain_from_dedup_on_changed_queries_x100": 31.54648767857287,
+   "n_queries_changed_by_dedup": 1,
+   "finish_reason_length": 2,
+   "validation_pass": true,
+   "validation": {
+    "n": 6602,
+    "ndcg10_x100": 94.70469092328108,
+    "ndcg10_x100_2dp": 94.7,
+    "parse_failures": 2,
+    "stored_flag_mismatch": 0,
+    "stored_ranked_ids_mismatch": 0,
+    "empty_ranking_not_flagged_failed": 3,
+    "n_queries_ndcg_gt_1": 0,
+    "n_queries_repeated_id_in_top10": 10,
+    "ndcg10_dedup_x100": 94.69991260039731,
+    "pass": true
+   },
+   "files": [
+    {
+     "file": "openwikitables__eklav__shard0of3_preds.json",
+     "bytes": 33406814,
+     "sha256": "06c381c278a5dab9fd36ad81b3950aa9cd95bb050600dbc83d80b9568a1018d6",
+     "n": 2201
+    },
+    {
+     "file": "openwikitables__eklav__shard1of3_preds.json",
+     "bytes": 32354820,
+     "sha256": "7f304c9db0fc1b0d6cf95ebd4f2f0d6091599bf74d33431d0529e4713de010da",
+     "n": 2201
+    },
+    {
+     "file": "openwikitables__eklav__shard2of3_preds.json",
+     "bytes": 33028121,
+     "sha256": "731c721494eac12fd31109f5bb23106038ccbc7c07a7db02971fd01fc1b7faed",
+     "n": 2200
+    }
+   ]
+  },
+  {
+   "source": "exp7a_16k/v3",
+   "source_dir": "<storage>",
+   "cap": 16384,
+   "dataset": "ottqa_small",
+   "method": "EKLAV",
+   "model_tag": "eklav",
+   "n": 2214,
+   "parse_failures": 0,
+   "ndcg10_harness": 90.84921283058314,
+   "ndcg10_dedup": 90.84921283058314,
+   "n_queries_ndcg_gt_1": 0,
+   "pct_queries_ndcg_gt_1": 0.0,
+   "max_ndcg10_harness": 1.0,
+   "max_ndcg10_dedup": 1.0,
+   "n_queries_with_repeated_id": 25,
+   "n_queries_repeated_id_in_top10": 7,
+   "mean_gain_from_dedup_on_changed_queries_x100": 0.0,
+   "n_queries_changed_by_dedup": 0,
+   "finish_reason_length": 0,
+   "validation_pass": true,
+   "validation": {
+    "n": 2214,
+    "ndcg10_x100": 90.84921283058314,
+    "ndcg10_x100_2dp": 90.85,
+    "parse_failures": 0,
+    "stored_flag_mismatch": 0,
+    "stored_ranked_ids_mismatch": 0,
+    "empty_ranking_not_flagged_failed": 4,
+    "n_queries_ndcg_gt_1": 0,
+    "n_queries_repeated_id_in_top10": 7,
+    "ndcg10_dedup_x100": 90.84921283058314,
+    "pass": true
+   },
+   "files": [
+    {
+     "file": "ottqa_small__eklav__shard0of2_preds.json",
+     "bytes": 17360528,
+     "sha256": "3fd01c6c1d107427de18cc66128c43ca7b091ca0738ae1648f5ef95a907083d8",
+     "n": 1107
+    },
+    {
+     "file": "ottqa_small__eklav__shard1of2_preds.json",
+     "bytes": 16807834,
+     "sha256": "62f1587e2735d237e51c8f45003d6e8b2d3e62291ef8aedd8f84bb6f0d0ed5fd",
+     "n": 1107
+    }
+   ]
+  },
+  {
+   "source": "t4",
+   "source_dir": "<storage>",
+   "cap": 8192,
+   "dataset": "aitqa",
+   "method": "Base",
+   "model_tag": "base",
+   "n": 515,
+   "parse_failures": 0,
+   "ndcg10_harness": 77.03510289487389,
+   "ndcg10_dedup": 71.8935034197417,
+   "n_queries_ndcg_gt_1": 42,
+   "pct_queries_ndcg_gt_1": 8.155339805825243,
+   "max_ndcg10_harness": 2.284604817970266,
+   "max_ndcg10_dedup": 1.0,
+   "n_queries_with_repeated_id": 112,
+   "n_queries_repeated_id_in_top10": 96,
+   "mean_gain_from_dedup_on_changed_queries_x100": 31.522901543965027,
+   "n_queries_changed_by_dedup": 84,
+   "finish_reason_length": null,
+   "validation_pass": true,
+   "validation": {
+    "n": 515,
+    "ndcg10_x100": 77.03510289487387,
+    "ndcg10_x100_2dp": 77.04,
+    "parse_failures": 0,
+    "stored_flag_mismatch": 0,
+    "stored_ranked_ids_mismatch": 0,
+    "empty_ranking_not_flagged_failed": 0,
+    "n_queries_ndcg_gt_1": 42,
+    "n_queries_repeated_id_in_top10": 96,
+    "ndcg10_dedup_x100": 71.8935034197417,
+    "published_table4": 77.04,
+    "matches_published": true,
+    "pass": true
+   },
+   "files": [
+    {
+     "file": "aitqa__base_preds.json",
+     "bytes": 2130830,
+     "sha256": "15b0a039ccc645637c1101e5c86bbe9186eeda0191751e458446e4250c9e1863",
+     "n": 515
+    }
+   ],
+   "published_table4": 77.04
+  },
+  {
+   "source": "t4",
+   "source_dir": "<storage>",
+   "cap": 8192,
+   "dataset": "aitqa",
+   "method": "EKLAV",
+   "model_tag": "eklav-checkpoint-300",
+   "n": 515,
+   "parse_failures": 13,
+   "ndcg10_harness": 85.99075262647625,
+   "ndcg10_dedup": 72.57256507852935,
+   "n_queries_ndcg_gt_1": 120,
+   "pct_queries_ndcg_gt_1": 23.300970873786408,
+   "max_ndcg10_harness": 2.3880618521063965,
+   "max_ndcg10_dedup": 1.0,
+   "n_queries_with_repeated_id": 291,
+   "n_queries_repeated_id_in_top10": 270,
+   "mean_gain_from_dedup_on_changed_queries_x100": 30.712740387522892,
+   "n_queries_changed_by_dedup": 225,
+   "finish_reason_length": null,
+   "validation_pass": true,
+   "validation": {
+    "n": 515,
+    "ndcg10_x100": 85.99075262647625,
+    "ndcg10_x100_2dp": 85.99,
+    "parse_failures": 13,
+    "stored_flag_mismatch": 0,
+    "stored_ranked_ids_mismatch": 0,
+    "empty_ranking_not_flagged_failed": 0,
+    "n_queries_ndcg_gt_1": 120,
+    "n_queries_repeated_id_in_top10": 270,
+    "ndcg10_dedup_x100": 72.57256507852937,
+    "published_table4": 85.99,
+    "matches_published": true,
+    "pass": true
+   },
+   "files": [
+    {
+     "file": "aitqa__eklav-checkpoint-300_preds.json",
+     "bytes": 5155078,
+     "sha256": "bcff3439e738ab969f203a2ac385b71340c89d05771211cd00b519b656fba80f",
+     "n": 515
+    }
+   ],
+   "published_table4": 85.99
+  },
+  {
+   "source": "t4",
+   "source_dir": "<storage>",
+   "cap": 8192,
+   "dataset": "aitqa",
+   "method": "NAIVE-SFT",
+   "model_tag": "naivesft-checkpoint-120",
+   "n": 515,
+   "parse_failures": 111,
+   "ndcg10_harness": 68.22627879573673,
+   "ndcg10_dedup": 61.25284164066147,
+   "n_queries_ndcg_gt_1": 80,
+   "pct_queries_ndcg_gt_1": 15.53398058252427,
+   "max_ndcg10_harness": 2.6401807204572205,
+   "max_ndcg10_dedup": 1.0,
+   "n_queries_with_repeated_id": 270,
+   "n_queries_repeated_id_in_top10": 227,
+   "mean_gain_from_dedup_on_changed_queries_x100": 20.759075924067968,
+   "n_queries_changed_by_dedup": 173,
+   "finish_reason_length": null,
+   "validation_pass": true,
+   "validation": {
+    "n": 515,
+    "ndcg10_x100": 68.22627879573673,
+    "ndcg10_x100_2dp": 68.23,
+    "parse_failures": 111,
+    "stored_flag_mismatch": 0,
+    "stored_ranked_ids_mismatch": 0,
+    "empty_ranking_not_flagged_failed": 0,
+    "n_queries_ndcg_gt_1": 80,
+    "n_queries_repeated_id_in_top10": 227,
+    "ndcg10_dedup_x100": 61.25284164066147,
+    "published_table4": 68.23,
+    "matches_published": true,
+    "pass": true
+   },
+   "files": [
+    {
+     "file": "aitqa__naivesft-checkpoint-120_preds.json",
+     "bytes": 7799642,
+     "sha256": "b14810eb2a0212a9cc97486cd7cd0bf5b3a45d52fb23de03bc9045d62e54520c",
+     "n": 515
+    }
+   ],
+   "published_table4": 68.23
+  },
+  {
+   "source": "t4",
+   "source_dir": "<storage>",
+   "cap": 8192,
+   "dataset": "aitqa",
+   "method": "STD-CoT",
+   "model_tag": "stdcot-checkpoint-160",
+   "n": 515,
+   "parse_failures": 12,
+   "ndcg10_harness": 88.24985050380626,
+   "ndcg10_dedup": 72.27445812761512,
+   "n_queries_ndcg_gt_1": 137,
+   "pct_queries_ndcg_gt_1": 26.601941747572816,
+   "max_ndcg10_harness": 2.6781011840945608,
+   "max_ndcg10_dedup": 1.0,
+   "n_queries_with_repeated_id": 320,
+   "n_queries_repeated_id_in_top10": 299,
+   "mean_gain_from_dedup_on_changed_queries_x100": 33.30901649286817,
+   "n_queries_changed_by_dedup": 247,
+   "finish_reason_length": null,
+   "validation_pass": true,
+   "validation": {
+    "n": 515,
+    "ndcg10_x100": 88.24985050380626,
+    "ndcg10_x100_2dp": 88.25,
+    "parse_failures": 12,
+    "stored_flag_mismatch": 0,
+    "stored_ranked_ids_mismatch": 0,
+    "empty_ranking_not_flagged_failed": 0,
+    "n_queries_ndcg_gt_1": 137,
+    "n_queries_repeated_id_in_top10": 299,
+    "ndcg10_dedup_x100": 72.27445812761512,
+    "published_table4": 88.25,
+    "matches_published": true,
+    "pass": true
+   },
+   "files": [
+    {
+     "file": "aitqa__stdcot-checkpoint-160_preds.json",
+     "bytes": 4638268,
+     "sha256": "f978216ffb12d070089481a565d2f0c81fbbcc564bae94f82ed840912a7b079f",
+     "n": 515
+    }
+   ],
+   "published_table4": 88.25
+  },
+  {
+   "source": "t4",
+   "source_dir": "<storage>",
+   "cap": 8192,
+   "dataset": "nq",
+   "method": "Base",
+   "model_tag": "base",
+   "n": 966,
+   "parse_failures": 24,
+   "ndcg10_harness": 72.09734493800016,
+   "ndcg10_dedup": 71.96983908357602,
+   "n_queries_ndcg_gt_1": 2,
+   "pct_queries_ndcg_gt_1": 0.2070393374741201,
+   "max_ndcg10_harness": 1.5,
+   "max_ndcg10_dedup": 1.0,
+   "n_queries_with_repeated_id": 123,
+   "n_queries_repeated_id_in_top10": 7,
+   "mean_gain_from_dedup_on_changed_queries_x100": 41.056885124579146,
+   "n_queries_changed_by_dedup": 3,
+   "finish_reason_length": null,
+   "validation_pass": true,
+   "validation": {
+    "n": 966,
+    "ndcg10_x100": 72.09734493800016,
+    "ndcg10_x100_2dp": 72.1,
+    "parse_failures": 24,
+    "stored_flag_mismatch": 0,
+    "stored_ranked_ids_mismatch": 0,
+    "empty_ranking_not_flagged_failed": 3,
+    "n_queries_ndcg_gt_1": 2,
+    "n_queries_repeated_id_in_top10": 7,
+    "ndcg10_dedup_x100": 71.969839083576,
+    "published_table4": 72.1,
+    "matches_published": true,
+    "pass": true
+   },
+   "files": [
+    {
+     "file": "nq__base_preds.json",
+     "bytes": 6484169,
+     "sha256": "9c1f56e04b904ce6d3bb2a7c8c11c92569969969c1446cdbd3a59da14f88a1ec",
+     "n": 966
+    }
+   ],
+   "published_table4": 72.1
+  },
+  {
+   "source": "t4",
+   "source_dir": "<storage>",
+   "cap": 8192,
+   "dataset": "nq",
+   "method": "EKLAV",
+   "model_tag": "eklav-checkpoint-300",
+   "n": 966,
+   "parse_failures": 22,
+   "ndcg10_harness": 72.20051208672953,
+   "ndcg10_dedup": 71.60377316148107,
+   "n_queries_ndcg_gt_1": 7,
+   "pct_queries_ndcg_gt_1": 0.7246376811594203,
+   "max_ndcg10_harness": 2.0177825608059994,
+   "max_ndcg10_dedup": 1.0,
+   "n_queries_with_repeated_id": 37,
+   "n_queries_repeated_id_in_top10": 24,
+   "mean_gain_from_dedup_on_changed_queries_x100": 48.03748348250056,
+   "n_queries_changed_by_dedup": 12,
+   "finish_reason_length": null,
+   "validation_pass": true,
+   "validation": {
+    "n": 966,
+    "ndcg10_x100": 72.20051208672953,
+    "ndcg10_x100_2dp": 72.2,
+    "parse_failures": 22,
+    "stored_flag_mismatch": 0,
+    "stored_ranked_ids_mismatch": 0,
+    "empty_ranking_not_flagged_failed": 0,
+    "n_queries_ndcg_gt_1": 7,
+    "n_queries_repeated_id_in_top10": 24,
+    "ndcg10_dedup_x100": 71.60377316148107,
+    "published_table4": 72.2,
+    "matches_published": true,
+    "pass": true
+   },
+   "files": [
+    {
+     "file": "nq__eklav-checkpoint-300_preds.json",
+     "bytes": 7160764,
+     "sha256": "d58863f6d57aafbfa8e0510a72faed95bb45c3755c1b1427f4dbcbcb0f2c8bb0",
+     "n": 966
+    }
+   ],
+   "published_table4": 72.2
+  },
+  {
+   "source": "t4",
+   "source_dir": "<storage>",
+   "cap": 8192,
+   "dataset": "nq",
+   "method": "NAIVE-SFT",
+   "model_tag": "naivesft-checkpoint-120",
+   "n": 966,
+   "parse_failures": 111,
+   "ndcg10_harness": 68.87749697382168,
+   "ndcg10_dedup": 67.78410466187606,
+   "n_queries_ndcg_gt_1": 18,
+   "pct_queries_ndcg_gt_1": 1.8633540372670807,
+   "max_ndcg10_harness": 1.8868528072345416,
+   "max_ndcg10_dedup": 1.0,
+   "n_queries_with_repeated_id": 139,
+   "n_queries_repeated_id_in_top10": 84,
+   "mean_gain_from_dedup_on_changed_queries_x100": 32.00657494968062,
+   "n_queries_changed_by_dedup": 33,
+   "finish_reason_length": null,
+   "validation_pass": true,
+   "validation": {
+    "n": 966,
+    "ndcg10_x100": 68.87749697382168,
+    "ndcg10_x100_2dp": 68.88,
+    "parse_failures": 111,
+    "stored_flag_mismatch": 0,
+    "stored_ranked_ids_mismatch": 0,
+    "empty_ranking_not_flagged_failed": 1,
+    "n_queries_ndcg_gt_1": 18,
+    "n_queries_repeated_id_in_top10": 84,
+    "ndcg10_dedup_x100": 67.78410466187606,
+    "published_table4": 68.88,
+    "matches_published": true,
+    "pass": true
+   },
+   "files": [
+    {
+     "file": "nq__naivesft-checkpoint-120_preds.json",
+     "bytes": 6990669,
+     "sha256": "459a17f2d8461c07276f60ed845b6efdb4eb88c2f9c40f4fc0dca238bc140979",
+     "n": 966
+    }
+   ],
+   "published_table4": 68.88
+  },
+  {
+   "source": "t4",
+   "source_dir": "<storage>",
+   "cap": 8192,
+   "dataset": "nq",
+   "method": "STD-CoT",
+   "model_tag": "stdcot-checkpoint-160",
+   "n": 966,
+   "parse_failures": 27,
+   "ndcg10_harness": 74.72702109937451,
+   "ndcg10_dedup": 73.28712845505883,
+   "n_queries_ndcg_gt_1": 15,
+   "pct_queries_ndcg_gt_1": 1.5527950310559007,
+   "max_ndcg10_harness": 2.333247437591728,
+   "max_ndcg10_dedup": 1.0,
+   "n_queries_with_repeated_id": 57,
+   "n_queries_repeated_id_in_top10": 41,
+   "mean_gain_from_dedup_on_changed_queries_x100": 63.22437701858836,
+   "n_queries_changed_by_dedup": 22,
+   "finish_reason_length": null,
+   "validation_pass": true,
+   "validation": {
+    "n": 966,
+    "ndcg10_x100": 74.72702109937451,
+    "ndcg10_x100_2dp": 74.73,
+    "parse_failures": 27,
+    "stored_flag_mismatch": 0,
+    "stored_ranked_ids_mismatch": 0,
+    "empty_ranking_not_flagged_failed": 0,
+    "n_queries_ndcg_gt_1": 15,
+    "n_queries_repeated_id_in_top10": 41,
+    "ndcg10_dedup_x100": 73.28712845505883,
+    "published_table4": 74.73,
+    "matches_published": true,
+    "pass": true
+   },
+   "files": [
+    {
+     "file": "nq__stdcot-checkpoint-160_preds.json",
+     "bytes": 10669483,
+     "sha256": "da0f8663ef4a63bb9cab3af1772d167ffdf23199ba13be114f9a66ce1e8505f9",
+     "n": 966
+    }
+   ],
+   "published_table4": 74.73
+  },
+  {
+   "source": "t4",
+   "source_dir": "<storage>",
+   "cap": 8192,
+   "dataset": "sqa",
+   "method": "Base",
+   "model_tag": "base",
+   "n": 148,
+   "parse_failures": 0,
+   "ndcg10_harness": 69.5122072473037,
+   "ndcg10_dedup": 69.5122072473037,
+   "n_queries_ndcg_gt_1": 0,
+   "pct_queries_ndcg_gt_1": 0.0,
+   "max_ndcg10_harness": 1.0,
+   "max_ndcg10_dedup": 1.0,
+   "n_queries_with_repeated_id": 13,
+   "n_queries_repeated_id_in_top10": 0,
+   "mean_gain_from_dedup_on_changed_queries_x100": 0.0,
+   "n_queries_changed_by_dedup": 0,
+   "finish_reason_length": null,
+   "validation_pass": true,
+   "validation": {
+    "n": 148,
+    "ndcg10_x100": 69.5122072473037,
+    "ndcg10_x100_2dp": 69.51,
+    "parse_failures": 0,
+    "stored_flag_mismatch": 0,
+    "stored_ranked_ids_mismatch": 0,
+    "empty_ranking_not_flagged_failed": 11,
+    "n_queries_ndcg_gt_1": 0,
+    "n_queries_repeated_id_in_top10": 0,
+    "ndcg10_dedup_x100": 69.5122072473037,
+    "published_table4": 69.51,
+    "matches_published": true,
+    "pass": true
+   },
+   "files": [
+    {
+     "file": "sqa__base_preds.json",
+     "bytes": 1130572,
+     "sha256": "4a0513c91ca1b0d1fee1896405ef4092b58d99ec479291a71387362c9e4a04a4",
+     "n": 148
+    }
+   ],
+   "published_table4": 69.51
+  },
+  {
+   "source": "t4",
+   "source_dir": "<storage>",
+   "cap": 8192,
+   "dataset": "sqa",
+   "method": "EKLAV",
+   "model_tag": "eklav-checkpoint-300",
+   "n": 148,
+   "parse_failures": 0,
+   "ndcg10_harness": 73.80968930885045,
+   "ndcg10_dedup": 73.80968930885045,
+   "n_queries_ndcg_gt_1": 0,
+   "pct_queries_ndcg_gt_1": 0.0,
+   "max_ndcg10_harness": 1.0,
+   "max_ndcg10_dedup": 1.0,
+   "n_queries_with_repeated_id": 0,
+   "n_queries_repeated_id_in_top10": 0,
+   "mean_gain_from_dedup_on_changed_queries_x100": 0.0,
+   "n_queries_changed_by_dedup": 0,
+   "finish_reason_length": null,
+   "validation_pass": true,
+   "validation": {
+    "n": 148,
+    "ndcg10_x100": 73.80968930885045,
+    "ndcg10_x100_2dp": 73.81,
+    "parse_failures": 0,
+    "stored_flag_mismatch": 0,
+    "stored_ranked_ids_mismatch": 0,
+    "empty_ranking_not_flagged_failed": 1,
+    "n_queries_ndcg_gt_1": 0,
+    "n_queries_repeated_id_in_top10": 0,
+    "ndcg10_dedup_x100": 73.80968930885045,
+    "published_table4": 73.81,
+    "matches_published": true,
+    "pass": true
+   },
+   "files": [
+    {
+     "file": "sqa__eklav-checkpoint-300_preds.json",
+     "bytes": 1317816,
+     "sha256": "c386133d392faaff10144474e9849412ae7cc63e8113db5810c441046508d46c",
+     "n": 148
+    }
+   ],
+   "published_table4": 73.81
+  },
+  {
+   "source": "t4",
+   "source_dir": "<storage>",
+   "cap": 8192,
+   "dataset": "sqa",
+   "method": "NAIVE-SFT",
+   "model_tag": "naivesft-checkpoint-120",
+   "n": 148,
+   "parse_failures": 9,
+   "ndcg10_harness": 71.41398438044826,
+   "ndcg10_dedup": 71.41398438044826,
+   "n_queries_ndcg_gt_1": 0,
+   "pct_queries_ndcg_gt_1": 0.0,
+   "max_ndcg10_harness": 1.0,
+   "max_ndcg10_dedup": 1.0,
+   "n_queries_with_repeated_id": 13,
+   "n_queries_repeated_id_in_top10": 0,
+   "mean_gain_from_dedup_on_changed_queries_x100": 0.0,
+   "n_queries_changed_by_dedup": 0,
+   "finish_reason_length": null,
+   "validation_pass": true,
+   "validation": {
+    "n": 148,
+    "ndcg10_x100": 71.41398438044824,
+    "ndcg10_x100_2dp": 71.41,
+    "parse_failures": 9,
+    "stored_flag_mismatch": 0,
+    "stored_ranked_ids_mismatch": 0,
+    "empty_ranking_not_flagged_failed": 0,
+    "n_queries_ndcg_gt_1": 0,
+    "n_queries_repeated_id_in_top10": 0,
+    "ndcg10_dedup_x100": 71.41398438044824,
+    "published_table4": 71.41,
+    "matches_published": true,
+    "pass": true
+   },
+   "files": [
+    {
+     "file": "sqa__naivesft-checkpoint-120_preds.json",
+     "bytes": 758243,
+     "sha256": "87e81f469fdf57758018e6d073e508ed1132744c540a5da59ad6ae36de84d18a",
+     "n": 148
+    }
+   ],
+   "published_table4": 71.41
+  },
+  {
+   "source": "t4",
+   "source_dir": "<storage>",
+   "cap": 8192,
+   "dataset": "sqa",
+   "method": "STD-CoT",
+   "model_tag": "stdcot-checkpoint-160",
+   "n": 148,
+   "parse_failures": 0,
+   "ndcg10_harness": 72.04935350658937,
+   "ndcg10_dedup": 72.04935350658937,
+   "n_queries_ndcg_gt_1": 0,
+   "pct_queries_ndcg_gt_1": 0.0,
+   "max_ndcg10_harness": 1.0,
+   "max_ndcg10_dedup": 1.0,
+   "n_queries_with_repeated_id": 1,
+   "n_queries_repeated_id_in_top10": 0,
+   "mean_gain_from_dedup_on_changed_queries_x100": 0.0,
+   "n_queries_changed_by_dedup": 0,
+   "finish_reason_length": null,
+   "validation_pass": true,
+   "validation": {
+    "n": 148,
+    "ndcg10_x100": 72.04935350658938,
+    "ndcg10_x100_2dp": 72.05,
+    "parse_failures": 0,
+    "stored_flag_mismatch": 0,
+    "stored_ranked_ids_mismatch": 0,
+    "empty_ranking_not_flagged_failed": 0,
+    "n_queries_ndcg_gt_1": 0,
+    "n_queries_repeated_id_in_top10": 0,
+    "ndcg10_dedup_x100": 72.04935350658938,
+    "published_table4": 72.05,
+    "matches_published": true,
+    "pass": true
+   },
+   "files": [
+    {
+     "file": "sqa__stdcot-checkpoint-160_preds.json",
+     "bytes": 1891548,
+     "sha256": "5d0f585162e8282d52bf40a1cf6dc5e11c37d6029a736f92014c95be8d0782f5",
+     "n": 148
+    }
+   ],
+   "published_table4": 72.05
+  },
+  {
+   "source": "t4",
+   "source_dir": "<storage>",
+   "cap": 8192,
+   "dataset": "tabfact",
+   "method": "Base",
+   "model_tag": "base",
+   "n": 15106,
+   "parse_failures": 489,
+   "ndcg10_harness": 60.0300167842316,
+   "ndcg10_dedup": 59.89303422948042,
+   "n_queries_ndcg_gt_1": 46,
+   "pct_queries_ndcg_gt_1": 0.30451476234608765,
+   "max_ndcg10_harness": 2.1321957377868976,
+   "max_ndcg10_dedup": 1.0,
+   "n_queries_with_repeated_id": 2542,
+   "n_queries_repeated_id_in_top10": 167,
+   "mean_gain_from_dedup_on_changed_queries_x100": 20.487707644269754,
+   "n_queries_changed_by_dedup": 101,
+   "finish_reason_length": null,
+   "validation_pass": true,
+   "validation": {
+    "n": 15106,
+    "ndcg10_x100": 60.0300167842316,
+    "ndcg10_x100_2dp": 60.03,
+    "parse_failures": 489,
+    "stored_flag_mismatch": 0,
+    "stored_ranked_ids_mismatch": 0,
+    "empty_ranking_not_flagged_failed": 206,
+    "n_queries_ndcg_gt_1": 46,
+    "n_queries_repeated_id_in_top10": 167,
+    "ndcg10_dedup_x100": 59.89303422948042,
+    "published_table4": 60.03,
+    "matches_published": true,
+    "pass": true
+   },
+   "files": [
+    {
+     "file": "tabfact__base_preds.json",
+     "bytes": 126785474,
+     "sha256": "889b52f56f50a8a4b9c79581db689613b3bf5325f0ce9d7a36af4578d72d9e2d",
+     "n": 15106
+    }
+   ],
+   "published_table4": 60.03
+  },
+  {
+   "source": "t4",
+   "source_dir": "<storage>",
+   "cap": 8192,
+   "dataset": "tabfact",
+   "method": "EKLAV",
+   "model_tag": "eklav-checkpoint-300",
+   "n": 15106,
+   "parse_failures": 45,
+   "ndcg10_harness": 68.89703595969306,
+   "ndcg10_dedup": 68.86457356325782,
+   "n_queries_ndcg_gt_1": 9,
+   "pct_queries_ndcg_gt_1": 0.059578975241625844,
+   "max_ndcg10_harness": 1.5508095940041022,
+   "max_ndcg10_dedup": 1.0,
+   "n_queries_with_repeated_id": 376,
+   "n_queries_repeated_id_in_top10": 39,
+   "mean_gain_from_dedup_on_changed_queries_x100": 22.289861843202278,
+   "n_queries_changed_by_dedup": 22,
+   "finish_reason_length": null,
+   "validation_pass": true,
+   "validation": {
+    "n": 15106,
+    "ndcg10_x100": 68.89703595969306,
+    "ndcg10_x100_2dp": 68.9,
+    "parse_failures": 45,
+    "stored_flag_mismatch": 0,
+    "stored_ranked_ids_mismatch": 0,
+    "empty_ranking_not_flagged_failed": 19,
+    "n_queries_ndcg_gt_1": 9,
+    "n_queries_repeated_id_in_top10": 39,
+    "ndcg10_dedup_x100": 68.86457356325784,
+    "published_table4": 68.9,
+    "matches_published": true,
+    "pass": true
+   },
+   "files": [
+    {
+     "file": "tabfact__eklav-checkpoint-300_preds.json",
+     "bytes": 148364640,
+     "sha256": "260901971cd09d2e41dcc3052efeb8f21c35ed9e451b1fe20884444e8d09755a",
+     "n": 15106
+    }
+   ],
+   "published_table4": 68.9
+  },
+  {
+   "source": "t4",
+   "source_dir": "<storage>",
+   "cap": 8192,
+   "dataset": "tabfact",
+   "method": "NAIVE-SFT",
+   "model_tag": "naivesft-checkpoint-120",
+   "n": 15106,
+   "parse_failures": 825,
+   "ndcg10_harness": 62.20339264759565,
+   "ndcg10_dedup": 62.160113582645046,
+   "n_queries_ndcg_gt_1": 18,
+   "pct_queries_ndcg_gt_1": 0.11915795048325169,
+   "max_ndcg10_harness": 1.3235866969737877,
+   "max_ndcg10_dedup": 1.0,
+   "n_queries_with_repeated_id": 1730,
+   "n_queries_repeated_id_in_top10": 93,
+   "mean_gain_from_dedup_on_changed_queries_x100": 15.566037027231653,
+   "n_queries_changed_by_dedup": 42,
+   "finish_reason_length": null,
+   "validation_pass": true,
+   "validation": {
+    "n": 15106,
+    "ndcg10_x100": 62.20339264759565,
+    "ndcg10_x100_2dp": 62.2,
+    "parse_failures": 825,
+    "stored_flag_mismatch": 0,
+    "stored_ranked_ids_mismatch": 0,
+    "empty_ranking_not_flagged_failed": 49,
+    "n_queries_ndcg_gt_1": 18,
+    "n_queries_repeated_id_in_top10": 93,
+    "ndcg10_dedup_x100": 62.16011358264506,
+    "published_table4": 62.2,
+    "matches_published": true,
+    "pass": true
+   },
+   "files": [
+    {
+     "file": "tabfact__naivesft-checkpoint-120_preds.json",
+     "bytes": 81050636,
+     "sha256": "7d559b66eabf8439284128ad75b0644f88c8d5bdd9c2acc6fa4239b7a7773a5b",
+     "n": 15106
+    }
+   ],
+   "published_table4": 62.2
+  },
+  {
+   "source": "t4",
+   "source_dir": "<storage>",
+   "cap": 8192,
+   "dataset": "tabfact",
+   "method": "STD-CoT",
+   "model_tag": "stdcot-checkpoint-160",
+   "n": 15106,
+   "parse_failures": 583,
+   "ndcg10_harness": 66.6146144485926,
+   "ndcg10_dedup": 66.54667518260811,
+   "n_queries_ndcg_gt_1": 26,
+   "pct_queries_ndcg_gt_1": 0.17211703958691912,
+   "max_ndcg10_harness": 1.6380101758463166,
+   "max_ndcg10_dedup": 1.0,
+   "n_queries_with_repeated_id": 692,
+   "n_queries_repeated_id_in_top10": 72,
+   "mean_gain_from_dedup_on_changed_queries_x100": 21.83596919067767,
+   "n_queries_changed_by_dedup": 47,
+   "finish_reason_length": null,
+   "validation_pass": true,
+   "validation": {
+    "n": 15106,
+    "ndcg10_x100": 66.6146144485926,
+    "ndcg10_x100_2dp": 66.61,
+    "parse_failures": 583,
+    "stored_flag_mismatch": 0,
+    "stored_ranked_ids_mismatch": 0,
+    "empty_ranking_not_flagged_failed": 18,
+    "n_queries_ndcg_gt_1": 26,
+    "n_queries_repeated_id_in_top10": 72,
+    "ndcg10_dedup_x100": 66.5466751826081,
+    "published_table4": 66.61,
+    "matches_published": true,
+    "pass": true
+   },
+   "files": [
+    {
+     "file": "tabfact__stdcot-checkpoint-160_preds.json",
+     "bytes": 209517953,
+     "sha256": "9030b382d644e5d6bf454616913acda37cadcb218755fbc2b1c0edb67bc4cbdc",
+     "n": 15106
+    }
+   ],
+   "published_table4": 66.61
+  },
+  {
+   "source": "t4",
+   "source_dir": "<storage>",
+   "cap": 8192,
+   "dataset": "tatqa",
+   "method": "Base",
+   "model_tag": "base",
+   "n": 362,
+   "parse_failures": 19,
+   "ndcg10_harness": 50.50814556318684,
+   "ndcg10_dedup": 50.45471285500527,
+   "n_queries_ndcg_gt_1": 0,
+   "pct_queries_ndcg_gt_1": 0.0,
+   "max_ndcg10_harness": 1.0,
+   "max_ndcg10_dedup": 1.0,
+   "n_queries_with_repeated_id": 122,
+   "n_queries_repeated_id_in_top10": 4,
+   "mean_gain_from_dedup_on_changed_queries_x100": 19.342640361727074,
+   "n_queries_changed_by_dedup": 1,
+   "finish_reason_length": null,
+   "validation_pass": true,
+   "validation": {
+    "n": 362,
+    "ndcg10_x100": 50.50814556318684,
+    "ndcg10_x100_2dp": 50.51,
+    "parse_failures": 19,
+    "stored_flag_mismatch": 0,
+    "stored_ranked_ids_mismatch": 0,
+    "empty_ranking_not_flagged_failed": 0,
+    "n_queries_ndcg_gt_1": 0,
+    "n_queries_repeated_id_in_top10": 4,
+    "ndcg10_dedup_x100": 50.45471285500527,
+    "published_table4": 50.51,
+    "matches_published": true,
+    "pass": true
+   },
+   "files": [
+    {
+     "file": "tatqa__base_preds.json",
+     "bytes": 3663599,
+     "sha256": "16c659f38efbf9825bd42e3b1ee0120ec4c9ce8a04e08e23e7d30a2e8ae43cca",
+     "n": 362
+    }
+   ],
+   "published_table4": 50.51
+  },
+  {
+   "source": "t4",
+   "source_dir": "<storage>",
+   "cap": 8192,
+   "dataset": "tatqa",
+   "method": "EKLAV",
+   "model_tag": "eklav-checkpoint-300",
+   "n": 362,
+   "parse_failures": 0,
+   "ndcg10_harness": 54.58858215050114,
+   "ndcg10_dedup": 54.58858215050114,
+   "n_queries_ndcg_gt_1": 0,
+   "pct_queries_ndcg_gt_1": 0.0,
+   "max_ndcg10_harness": 1.0,
+   "max_ndcg10_dedup": 1.0,
+   "n_queries_with_repeated_id": 8,
+   "n_queries_repeated_id_in_top10": 0,
+   "mean_gain_from_dedup_on_changed_queries_x100": 0.0,
+   "n_queries_changed_by_dedup": 0,
+   "finish_reason_length": null,
+   "validation_pass": true,
+   "validation": {
+    "n": 362,
+    "ndcg10_x100": 54.58858215050114,
+    "ndcg10_x100_2dp": 54.59,
+    "parse_failures": 0,
+    "stored_flag_mismatch": 0,
+    "stored_ranked_ids_mismatch": 0,
+    "empty_ranking_not_flagged_failed": 0,
+    "n_queries_ndcg_gt_1": 0,
+    "n_queries_repeated_id_in_top10": 0,
+    "ndcg10_dedup_x100": 54.58858215050114,
+    "published_table4": 54.59,
+    "matches_published": true,
+    "pass": true
+   },
+   "files": [
+    {
+     "file": "tatqa__eklav-checkpoint-300_preds.json",
+     "bytes": 3565158,
+     "sha256": "f535c15d4795410216b6f89af76115e4e721355b56fd73919fde68f7fc5516f1",
+     "n": 362
+    }
+   ],
+   "published_table4": 54.59
+  },
+  {
+   "source": "t4",
+   "source_dir": "<storage>",
+   "cap": 8192,
+   "dataset": "tatqa",
+   "method": "NAIVE-SFT",
+   "model_tag": "naivesft-checkpoint-120",
+   "n": 362,
+   "parse_failures": 29,
+   "ndcg10_harness": 49.591955909984094,
+   "ndcg10_dedup": 49.591955909984094,
+   "n_queries_ndcg_gt_1": 0,
+   "pct_queries_ndcg_gt_1": 0.0,
+   "max_ndcg10_harness": 1.0,
+   "max_ndcg10_dedup": 1.0,
+   "n_queries_with_repeated_id": 38,
+   "n_queries_repeated_id_in_top10": 0,
+   "mean_gain_from_dedup_on_changed_queries_x100": 0.0,
+   "n_queries_changed_by_dedup": 0,
+   "finish_reason_length": null,
+   "validation_pass": true,
+   "validation": {
+    "n": 362,
+    "ndcg10_x100": 49.59195590998409,
+    "ndcg10_x100_2dp": 49.59,
+    "parse_failures": 29,
+    "stored_flag_mismatch": 0,
+    "stored_ranked_ids_mismatch": 0,
+    "empty_ranking_not_flagged_failed": 0,
+    "n_queries_ndcg_gt_1": 0,
+    "n_queries_repeated_id_in_top10": 0,
+    "ndcg10_dedup_x100": 49.59195590998409,
+    "published_table4": 49.59,
+    "matches_published": true,
+    "pass": true
+   },
+   "files": [
+    {
+     "file": "tatqa__naivesft-checkpoint-120_preds.json",
+     "bytes": 1851662,
+     "sha256": "360b7dd943d3f1d46bca43643356d5b4bd76f95f40ef237914b2e270ed315b1e",
+     "n": 362
+    }
+   ],
+   "published_table4": 49.59
+  },
+  {
+   "source": "t4",
+   "source_dir": "<storage>",
+   "cap": 8192,
+   "dataset": "tatqa",
+   "method": "STD-CoT",
+   "model_tag": "stdcot-checkpoint-160",
+   "n": 362,
+   "parse_failures": 23,
+   "ndcg10_harness": 52.0301762159656,
+   "ndcg10_dedup": 52.0301762159656,
+   "n_queries_ndcg_gt_1": 0,
+   "pct_queries_ndcg_gt_1": 0.0,
+   "max_ndcg10_harness": 1.0,
+   "max_ndcg10_dedup": 1.0,
+   "n_queries_with_repeated_id": 29,
+   "n_queries_repeated_id_in_top10": 1,
+   "mean_gain_from_dedup_on_changed_queries_x100": 0.0,
+   "n_queries_changed_by_dedup": 0,
+   "finish_reason_length": null,
+   "validation_pass": true,
+   "validation": {
+    "n": 362,
+    "ndcg10_x100": 52.0301762159656,
+    "ndcg10_x100_2dp": 52.03,
+    "parse_failures": 23,
+    "stored_flag_mismatch": 0,
+    "stored_ranked_ids_mismatch": 0,
+    "empty_ranking_not_flagged_failed": 0,
+    "n_queries_ndcg_gt_1": 0,
+    "n_queries_repeated_id_in_top10": 1,
+    "ndcg10_dedup_x100": 52.0301762159656,
+    "published_table4": 52.03,
+    "matches_published": true,
+    "pass": true
+   },
+   "files": [
+    {
+     "file": "tatqa__stdcot-checkpoint-160_preds.json",
+     "bytes": 4908733,
+     "sha256": "e0380a734533f5fb561a5036575241fcc57e4d79fcbe9a199909ff3df08023d6",
+     "n": 362
+    }
+   ],
+   "published_table4": 52.03
+  }
+ ],
+ "comparisons": [
+  {
+   "n_queries": 148,
+   "n_valid_both": 148,
+   "fail_only_B": 0,
+   "fail_only_A": 0,
+   "fail_both": 0,
+   "harness": {
+    "all_queries": {
+     "n": 148,
+     "A": 73.80968930885047,
+     "B": 72.04935350658938,
+     "diff": 1.760335802261082,
+     "diff_ci95": [
+      -2.6976092631453987,
+      6.186078638296899
+     ],
+     "share_diff_gt0": 0.7713,
+     "rel_pct": 2.443236082749983,
+     "rel_ci95": [
+      -3.623272647738302,
+      8.951469833143626
+     ]
+    },
+    "valid_both": {
+     "n": 148,
+     "A": 73.80968930885047,
+     "B": 72.04935350658938,
+     "diff": 1.760335802261082,
+     "diff_ci95": [
+      -2.6976092631453987,
+      6.186078638296899
+     ],
+     "share_diff_gt0": 0.7713,
+     "rel_pct": 2.443236082749983,
+     "rel_ci95": [
+      -3.623272647738302,
+      8.951469833143626
+     ]
+    }
+   },
+   "dedup": {
+    "all_queries": {
+     "n": 148,
+     "A": 73.80968930885047,
+     "B": 72.04935350658938,
+     "diff": 1.760335802261082,
+     "diff_ci95": [
+      -2.6976092631453987,
+      6.186078638296899
+     ],
+     "share_diff_gt0": 0.7713,
+     "rel_pct": 2.443236082749983,
+     "rel_ci95": [
+      -3.623272647738302,
+      8.951469833143626
+     ]
+    },
+    "valid_both": {
+     "n": 148,
+     "A": 73.80968930885047,
+     "B": 72.04935350658938,
+     "diff": 1.760335802261082,
+     "diff_ci95": [
+      -2.6976092631453987,
+      6.186078638296899
+     ],
+     "share_diff_gt0": 0.7713,
+     "rel_pct": 2.443236082749983,
+     "rel_ci95": [
+      -3.623272647738302,
+      8.951469833143626
+     ]
+    }
+   },
+   "id": "t4/sqa/EKLAV-vs-STD-CoT",
+   "source": "t4",
+   "dataset": "sqa",
+   "A": "EKLAV",
+   "B": "STD-CoT",
+   "cap": 8192
+  },
+  {
+   "n_queries": 148,
+   "n_valid_both": 139,
+   "fail_only_B": 9,
+   "fail_only_A": 0,
+   "fail_both": 0,
+   "harness": {
+    "all_queries": {
+     "n": 148,
+     "A": 73.80968930885047,
+     "B": 71.41398438044824,
+     "diff": 2.3957049284022247,
+     "diff_ci95": [
+      -2.165011182846973,
+      6.927069523317333
+     ],
+     "share_diff_gt0": 0.8479,
+     "rel_pct": 3.354671986426964,
+     "rel_ci95": [
+      -2.906076565255486,
+      10.203896863894876
+     ]
+    },
+    "valid_both": {
+     "n": 139,
+     "A": 75.55480931341896,
+     "B": 76.03791142666432,
+     "diff": -0.48310211324536567,
+     "diff_ci95": [
+      -4.737483180442053,
+      3.6250916983767945
+     ],
+     "share_diff_gt0": 0.4137,
+     "rel_pct": -0.6353437439050379,
+     "rel_ci95": [
+      -6.090387295972577,
+      4.988007629855531
+     ]
+    }
+   },
+   "dedup": {
+    "all_queries": {
+     "n": 148,
+     "A": 73.80968930885047,
+     "B": 71.41398438044824,
+     "diff": 2.3957049284022247,
+     "diff_ci95": [
+      -2.165011182846973,
+      6.927069523317333
+     ],
+     "share_diff_gt0": 0.8479,
+     "rel_pct": 3.354671986426964,
+     "rel_ci95": [
+      -2.906076565255486,
+      10.203896863894876
+     ]
+    },
+    "valid_both": {
+     "n": 139,
+     "A": 75.55480931341896,
+     "B": 76.03791142666432,
+     "diff": -0.48310211324536567,
+     "diff_ci95": [
+      -4.737483180442053,
+      3.6250916983767945
+     ],
+     "share_diff_gt0": 0.4137,
+     "rel_pct": -0.6353437439050379,
+     "rel_ci95": [
+      -6.090387295972577,
+      4.988007629855531
+     ]
+    }
+   },
+   "id": "t4/sqa/EKLAV-vs-NAIVE-SFT",
+   "source": "t4",
+   "dataset": "sqa",
+   "A": "EKLAV",
+   "B": "NAIVE-SFT",
+   "cap": 8192
+  },
+  {
+   "n_queries": 148,
+   "n_valid_both": 148,
+   "fail_only_B": 0,
+   "fail_only_A": 0,
+   "fail_both": 0,
+   "harness": {
+    "all_queries": {
+     "n": 148,
+     "A": 73.80968930885047,
+     "B": 69.51220724730369,
+     "diff": 4.2974820615467735,
+     "diff_ci95": [
+      0.37931701839468857,
+      8.279815949073422
+     ],
+     "share_diff_gt0": 0.9841,
+     "rel_pct": 6.1823415364406635,
+     "rel_ci95": [
+      0.5249268470623952,
+      12.461188969396787
+     ]
+    },
+    "valid_both": {
+     "n": 148,
+     "A": 73.80968930885047,
+     "B": 69.51220724730369,
+     "diff": 4.2974820615467735,
+     "diff_ci95": [
+      0.37931701839468857,
+      8.279815949073422
+     ],
+     "share_diff_gt0": 0.9841,
+     "rel_pct": 6.1823415364406635,
+     "rel_ci95": [
+      0.5249268470623952,
+      12.461188969396787
+     ]
+    }
+   },
+   "dedup": {
+    "all_queries": {
+     "n": 148,
+     "A": 73.80968930885047,
+     "B": 69.51220724730369,
+     "diff": 4.2974820615467735,
+     "diff_ci95": [
+      0.37931701839468857,
+      8.279815949073422
+     ],
+     "share_diff_gt0": 0.9841,
+     "rel_pct": 6.1823415364406635,
+     "rel_ci95": [
+      0.5249268470623952,
+      12.461188969396787
+     ]
+    },
+    "valid_both": {
+     "n": 148,
+     "A": 73.80968930885047,
+     "B": 69.51220724730369,
+     "diff": 4.2974820615467735,
+     "diff_ci95": [
+      0.37931701839468857,
+      8.279815949073422
+     ],
+     "share_diff_gt0": 0.9841,
+     "rel_pct": 6.1823415364406635,
+     "rel_ci95": [
+      0.5249268470623952,
+      12.461188969396787
+     ]
+    }
+   },
+   "id": "t4/sqa/EKLAV-vs-Base",
+   "source": "t4",
+   "dataset": "sqa",
+   "A": "EKLAV",
+   "B": "Base",
+   "cap": 8192
+  },
+  {
+   "n_queries": 362,
+   "n_valid_both": 339,
+   "fail_only_B": 23,
+   "fail_only_A": 0,
+   "fail_both": 0,
+   "harness": {
+    "all_queries": {
+     "n": 362,
+     "A": 54.58858215050114,
+     "B": 52.030176215965604,
+     "diff": 2.5584059345355357,
+     "diff_ci95": [
+      0.38474404767717996,
+      4.771937976023175
+     ],
+     "share_diff_gt0": 0.9903,
+     "rel_pct": 4.917157927576808,
+     "rel_ci95": [
+      0.7178601937529903,
+      9.490092156495507
+     ]
+    },
+    "valid_both": {
+     "n": 339,
+     "A": 55.746010212931616,
+     "B": 55.56024716867122,
+     "diff": 0.1857630442603977,
+     "diff_ci95": [
+      -1.711128136376517,
+      2.1706678756523243
+     ],
+     "share_diff_gt0": 0.5868,
+     "rel_pct": 0.3343452445350963,
+     "rel_ci95": [
+      -3.016409340017104,
+      3.978548207064885
+     ]
+    }
+   },
+   "dedup": {
+    "all_queries": {
+     "n": 362,
+     "A": 54.58858215050114,
+     "B": 52.030176215965604,
+     "diff": 2.5584059345355357,
+     "diff_ci95": [
+      0.38474404767717996,
+      4.771937976023175
+     ],
+     "share_diff_gt0": 0.9903,
+     "rel_pct": 4.917157927576808,
+     "rel_ci95": [
+      0.7178601937529903,
+      9.490092156495507
+     ]
+    },
+    "valid_both": {
+     "n": 339,
+     "A": 55.746010212931616,
+     "B": 55.56024716867122,
+     "diff": 0.1857630442603977,
+     "diff_ci95": [
+      -1.711128136376517,
+      2.1706678756523243
+     ],
+     "share_diff_gt0": 0.5868,
+     "rel_pct": 0.3343452445350963,
+     "rel_ci95": [
+      -3.016409340017104,
+      3.978548207064885
+     ]
+    }
+   },
+   "id": "t4/tatqa/EKLAV-vs-STD-CoT",
+   "source": "t4",
+   "dataset": "tatqa",
+   "A": "EKLAV",
+   "B": "STD-CoT",
+   "cap": 8192
+  },
+  {
+   "n_queries": 362,
+   "n_valid_both": 333,
+   "fail_only_B": 29,
+   "fail_only_A": 0,
+   "fail_both": 0,
+   "harness": {
+    "all_queries": {
+     "n": 362,
+     "A": 54.58858215050114,
+     "B": 49.591955909984094,
+     "diff": 4.996626240517045,
+     "diff_ci95": [
+      2.477500969118414,
+      7.659271457315269
+     ],
+     "share_diff_gt0": 1.0,
+     "rel_pct": 10.075477260035031,
+     "rel_ci95": [
+      4.8640472855542995,
+      16.090628216567808
+     ]
+    },
+    "valid_both": {
+     "n": 333,
+     "A": 55.296640432955115,
+     "B": 53.91077489313585,
+     "diff": 1.3858655398192639,
+     "diff_ci95": [
+      -0.8428596323837563,
+      3.617794900960371
+     ],
+     "share_diff_gt0": 0.8883,
+     "rel_pct": 2.5706652196455777,
+     "rel_ci95": [
+      -1.5274458020600914,
+      6.907660190581818
+     ]
+    }
+   },
+   "dedup": {
+    "all_queries": {
+     "n": 362,
+     "A": 54.58858215050114,
+     "B": 49.591955909984094,
+     "diff": 4.996626240517045,
+     "diff_ci95": [
+      2.477500969118414,
+      7.659271457315269
+     ],
+     "share_diff_gt0": 1.0,
+     "rel_pct": 10.075477260035031,
+     "rel_ci95": [
+      4.8640472855542995,
+      16.090628216567808
+     ]
+    },
+    "valid_both": {
+     "n": 333,
+     "A": 55.296640432955115,
+     "B": 53.91077489313585,
+     "diff": 1.3858655398192639,
+     "diff_ci95": [
+      -0.8428596323837563,
+      3.617794900960371
+     ],
+     "share_diff_gt0": 0.8883,
+     "rel_pct": 2.5706652196455777,
+     "rel_ci95": [
+      -1.5274458020600914,
+      6.907660190581818
+     ]
+    }
+   },
+   "id": "t4/tatqa/EKLAV-vs-NAIVE-SFT",
+   "source": "t4",
+   "dataset": "tatqa",
+   "A": "EKLAV",
+   "B": "NAIVE-SFT",
+   "cap": 8192
+  },
+  {
+   "n_queries": 362,
+   "n_valid_both": 343,
+   "fail_only_B": 19,
+   "fail_only_A": 0,
+   "fail_both": 0,
+   "harness": {
+    "all_queries": {
+     "n": 362,
+     "A": 54.58858215050114,
+     "B": 50.50814556318684,
+     "diff": 4.080436587314303,
+     "diff_ci95": [
+      1.589886170651646,
+      6.574514876458741
+     ],
+     "share_diff_gt0": 0.9995,
+     "rel_pct": 8.078769358517794,
+     "rel_ci95": [
+      3.0396808211214714,
+      13.580652825156148
+     ]
+    },
+    "valid_both": {
+     "n": 343,
+     "A": 54.96802595858562,
+     "B": 53.30597286843625,
+     "diff": 1.6620530901493709,
+     "diff_ci95": [
+      -0.6167573814220576,
+      3.9623186043716245
+     ],
+     "share_diff_gt0": 0.9203,
+     "rel_pct": 3.1179490790862436,
+     "rel_ci95": [
+      -1.1352810284652932,
+      7.640180201099842
+     ]
+    }
+   },
+   "dedup": {
+    "all_queries": {
+     "n": 362,
+     "A": 54.58858215050114,
+     "B": 50.45471285500527,
+     "diff": 4.13386929549587,
+     "diff_ci95": [
+      1.644900607102216,
+      6.616296164862099
+     ],
+     "share_diff_gt0": 0.9996,
+     "rel_pct": 8.193227275667226,
+     "rel_ci95": [
+      3.1580359893725243,
+      13.660558323062276
+     ]
+    },
+    "valid_both": {
+     "n": 343,
+     "A": 54.96802595858562,
+     "B": 53.24958033093851,
+     "diff": 1.7184456276471138,
+     "diff_ci95": [
+      -0.5726659288923484,
+      4.019194641413017
+     ],
+     "share_diff_gt0": 0.9276,
+     "rel_pct": 3.227153372791336,
+     "rel_ci95": [
+      -1.040229956867379,
+      7.758482840719072
+     ]
+    }
+   },
+   "id": "t4/tatqa/EKLAV-vs-Base",
+   "source": "t4",
+   "dataset": "tatqa",
+   "A": "EKLAV",
+   "B": "Base",
+   "cap": 8192
+  },
+  {
+   "n_queries": 15106,
+   "n_valid_both": 14487,
+   "fail_only_B": 574,
+   "fail_only_A": 36,
+   "fail_both": 9,
+   "harness": {
+    "all_queries": {
+     "n": 15106,
+     "A": 68.89703595969306,
+     "B": 66.6146144485926,
+     "diff": 2.282421511100452,
+     "diff_ci95": [
+      1.8628146440858628,
+      2.6804363230956274
+     ],
+     "share_diff_gt0": 1.0,
+     "rel_pct": 3.426307470205096,
+     "rel_ci95": [
+      2.787601804686725,
+      4.038457610967935
+     ]
+    },
+    "valid_both": {
+     "n": 14487,
+     "A": 69.6341599238137,
+     "B": 69.34051081195774,
+     "diff": 0.2936491118559559,
+     "diff_ci95": [
+      -0.07800333841950184,
+      0.662691098251354
+     ],
+     "share_diff_gt0": 0.9398,
+     "rel_pct": 0.42348853277457577,
+     "rel_ci95": [
+      -0.11184350649930586,
+      0.9589914478506837
+     ]
+    }
+   },
+   "dedup": {
+    "all_queries": {
+     "n": 15106,
+     "A": 68.86457356325784,
+     "B": 66.5466751826081,
+     "diff": 2.317898380649737,
+     "diff_ci95": [
+      1.904282415395405,
+      2.7159966960290745
+     ],
+     "share_diff_gt0": 1.0,
+     "rel_pct": 3.4831167361694386,
+     "rel_ci95": [
+      2.8484685542805437,
+      4.096537644074825
+     ]
+    },
+    "valid_both": {
+     "n": 14487,
+     "A": 69.60031047530467,
+     "B": 69.26966863952991,
+     "diff": 0.33064183577475603,
+     "diff_ci95": [
+      -0.042937563263559395,
+      0.7005075877044049
+     ],
+     "share_diff_gt0": 0.9588,
+     "rel_pct": 0.4773255629319839,
+     "rel_ci95": [
+      -0.062066231560666096,
+      1.0136125347973544
+     ]
+    }
+   },
+   "id": "t4/tabfact/EKLAV-vs-STD-CoT",
+   "source": "t4",
+   "dataset": "tabfact",
+   "A": "EKLAV",
+   "B": "STD-CoT",
+   "cap": 8192
+  },
+  {
+   "n_queries": 15106,
+   "n_valid_both": 14239,
+   "fail_only_B": 822,
+   "fail_only_A": 42,
+   "fail_both": 3,
+   "harness": {
+    "all_queries": {
+     "n": 15106,
+     "A": 68.89703595969306,
+     "B": 62.20339264759565,
+     "diff": 6.693643312097407,
+     "diff_ci95": [
+      6.250126090160487,
+      7.132135624964447
+     ],
+     "share_diff_gt0": 1.0,
+     "rel_pct": 10.760897480334036,
+     "rel_ci95": [
+      9.994800612747243,
+      11.513117284702766
+     ]
+    },
+    "valid_both": {
+     "n": 14239,
+     "A": 69.4762730431416,
+     "B": 65.85706677282549,
+     "diff": 3.6192062703161128,
+     "diff_ci95": [
+      3.2260419947465073,
+      4.003165320889557
+     ],
+     "share_diff_gt0": 1.0,
+     "rel_pct": 5.495547323418754,
+     "rel_ci95": [
+      4.883864815212435,
+      6.102144884309553
+     ]
+    }
+   },
+   "dedup": {
+    "all_queries": {
+     "n": 15106,
+     "A": 68.86457356325784,
+     "B": 62.16011358264505,
+     "diff": 6.704459980612782,
+     "diff_ci95": [
+      6.264734479240589,
+      7.144658994345398
+     ],
+     "share_diff_gt0": 1.0,
+     "rel_pct": 10.785791071148639,
+     "rel_ci95": [
+      10.023388939534255,
+      11.537684178051684
+     ]
+    },
+    "valid_both": {
+     "n": 14239,
+     "A": 69.44287372682712,
+     "B": 65.81115248424176,
+     "diff": 3.631721242585357,
+     "diff_ci95": [
+      3.237811972868911,
+      4.016498176387794
+     ],
+     "share_diff_gt0": 1.0,
+     "rel_pct": 5.518397878619371,
+     "rel_ci95": [
+      4.906601849338426,
+      6.124124500990544
+     ]
+    }
+   },
+   "id": "t4/tabfact/EKLAV-vs-NAIVE-SFT",
+   "source": "t4",
+   "dataset": "tabfact",
+   "A": "EKLAV",
+   "B": "NAIVE-SFT",
+   "cap": 8192
+  },
+  {
+   "n_queries": 15106,
+   "n_valid_both": 14577,
+   "fail_only_B": 484,
+   "fail_only_A": 40,
+   "fail_both": 5,
+   "harness": {
+    "all_queries": {
+     "n": 15106,
+     "A": 68.89703595969306,
+     "B": 60.0300167842316,
+     "diff": 8.867019175461458,
+     "diff_ci95": [
+      8.446227818909154,
+      9.284491743320842
+     ],
+     "share_diff_gt0": 1.0,
+     "rel_pct": 14.770975672608182,
+     "rel_ci95": [
+      14.0131550000534,
+      15.52640561531815
+     ]
+    },
+    "valid_both": {
+     "n": 14577,
+     "A": 69.43592875640168,
+     "B": 62.09744435213089,
+     "diff": 7.338484404270787,
+     "diff_ci95": [
+      6.951947986883998,
+      7.719824757837344
+     ],
+     "share_diff_gt0": 1.0,
+     "rel_pct": 11.817691502176876,
+     "rel_ci95": [
+      11.16184120610842,
+      12.47965138560243
+     ]
+    }
+   },
+   "dedup": {
+    "all_queries": {
+     "n": 15106,
+     "A": 68.86457356325784,
+     "B": 59.893034229480435,
+     "diff": 8.9715393337774,
+     "diff_ci95": [
+      8.554122397102663,
+      9.382423881085359
+     ],
+     "share_diff_gt0": 1.0,
+     "rel_pct": 14.979270042327302,
+     "rel_ci95": [
+      14.221138158785978,
+      15.729247946658598
+     ]
+    },
+    "valid_both": {
+     "n": 14577,
+     "A": 69.40350418125783,
+     "B": 61.956756905990176,
+     "diff": 7.446747275267654,
+     "diff_ci95": [
+      7.062189196522634,
+      7.827831615987635
+     ],
+     "share_diff_gt0": 1.0,
+     "rel_pct": 12.019265770425887,
+     "rel_ci95": [
+      11.36364145487669,
+      12.677944946300485
+     ]
+    }
+   },
+   "id": "t4/tabfact/EKLAV-vs-Base",
+   "source": "t4",
+   "dataset": "tabfact",
+   "A": "EKLAV",
+   "B": "Base",
+   "cap": 8192
+  },
+  {
+   "n_queries": 966,
+   "n_valid_both": 922,
+   "fail_only_B": 22,
+   "fail_only_A": 17,
+   "fail_both": 5,
+   "harness": {
+    "all_queries": {
+     "n": 966,
+     "A": 72.20051208672952,
+     "B": 74.72702109937451,
+     "diff": -2.5265090126449934,
+     "diff_ci95": [
+      -4.705930146402063,
+      -0.4265353892530054
+     ],
+     "share_diff_gt0": 0.0079,
+     "rel_pct": -3.380984516009485,
+     "rel_ci95": [
+      -6.212169848746423,
+      -0.5809017696207289
+     ]
+    },
+    "valid_both": {
+     "n": 922,
+     "A": 73.90240271429465,
+     "B": 76.31923938960082,
+     "diff": -2.416836675306172,
+     "diff_ci95": [
+      -4.207376409888334,
+      -0.6659336855980909
+     ],
+     "share_diff_gt0": 0.0047,
+     "rel_pct": -3.1667462813256066,
+     "rel_ci95": [
+      -5.4852478466033405,
+      -0.8793963515593879
+     ]
+    }
+   },
+   "dedup": {
+    "all_queries": {
+     "n": 966,
+     "A": 71.60377316148107,
+     "B": 73.28712845505883,
+     "diff": -1.6833552935777618,
+     "diff_ci95": [
+      -3.5819335238035896,
+      0.17247399213851186
+     ],
+     "share_diff_gt0": 0.0399,
+     "rel_pct": -2.296931711016662,
+     "rel_ci95": [
+      -4.841012333644787,
+      0.24033025070618863
+     ]
+    },
+    "valid_both": {
+     "n": 922,
+     "A": 73.34104844237707,
+     "B": 75.14346324536842,
+     "diff": -1.8024148029913505,
+     "diff_ci95": [
+      -3.3607727700890004,
+      -0.2333479149372609
+     ],
+     "share_diff_gt0": 0.012,
+     "rel_pct": -2.398631531136469,
+     "rel_ci95": [
+      -4.443556792409327,
+      -0.31054386530244593
+     ]
+    }
+   },
+   "id": "t4/nq/EKLAV-vs-STD-CoT",
+   "source": "t4",
+   "dataset": "nq",
+   "A": "EKLAV",
+   "B": "STD-CoT",
+   "cap": 8192
+  },
+  {
+   "n_queries": 966,
+   "n_valid_both": 843,
+   "fail_only_B": 101,
+   "fail_only_A": 12,
+   "fail_both": 10,
+   "harness": {
+    "all_queries": {
+     "n": 966,
+     "A": 72.20051208672952,
+     "B": 68.87749697382166,
+     "diff": 3.3230151129078536,
+     "diff_ci95": [
+      0.9479237928386848,
+      5.648624049583236
+     ],
+     "share_diff_gt0": 0.997,
+     "rel_pct": 4.824529431101184,
+     "rel_ci95": [
+      1.3454015829081856,
+      8.392544472414654
+     ]
+    },
+    "valid_both": {
+     "n": 843,
+     "A": 75.96199434958254,
+     "B": 77.472688168443,
+     "diff": -1.5106938188604602,
+     "diff_ci95": [
+      -3.406535144779358,
+      0.38180413078658854
+     ],
+     "share_diff_gt0": 0.0573,
+     "rel_pct": -1.9499695371043186,
+     "rel_ci95": [
+      -4.3476409611064515,
+      0.5017967947042303
+     ]
+    }
+   },
+   "dedup": {
+    "all_queries": {
+     "n": 966,
+     "A": 71.60377316148107,
+     "B": 67.78410466187606,
+     "diff": 3.819668499605015,
+     "diff_ci95": [
+      1.619280718025911,
+      5.947013550434492
+     ],
+     "share_diff_gt0": 0.9998,
+     "rel_pct": 5.6350504571218725,
+     "rel_ci95": [
+      2.346593737466899,
+      8.934655772493205
+     ]
+    },
+    "valid_both": {
+     "n": 843,
+     "A": 75.70489748307682,
+     "B": 76.29460513406302,
+     "diff": -0.5897076509861989,
+     "diff_ci95": [
+      -2.3348860736462163,
+      1.2021081712542494
+     ],
+     "share_diff_gt0": 0.2587,
+     "rel_pct": -0.7729349276400068,
+     "rel_ci95": [
+      -3.034928545309231,
+      1.600152613565461
+     ]
+    }
+   },
+   "id": "t4/nq/EKLAV-vs-NAIVE-SFT",
+   "source": "t4",
+   "dataset": "nq",
+   "A": "EKLAV",
+   "B": "NAIVE-SFT",
+   "cap": 8192
+  },
+  {
+   "n_queries": 966,
+   "n_valid_both": 920,
+   "fail_only_B": 24,
+   "fail_only_A": 22,
+   "fail_both": 0,
+   "harness": {
+    "all_queries": {
+     "n": 966,
+     "A": 72.20051208672952,
+     "B": 72.09734493800016,
+     "diff": 0.10316714872935506,
+     "diff_ci95": [
+      -1.8267097207746512,
+      1.9674055282527823
+     ],
+     "share_diff_gt0": 0.5342,
+     "rel_pct": 0.14309424129012416,
+     "rel_ci95": [
+      -2.5036604265882576,
+      2.775683323788083
+     ]
+    },
+    "valid_both": {
+     "n": 920,
+     "A": 73.94878419924261,
+     "B": 73.78720493552507,
+     "diff": 0.16157926371754172,
+     "diff_ci95": [
+      -1.4466058085286568,
+      1.7747612634404806
+     ],
+     "share_diff_gt0": 0.5724,
+     "rel_pct": 0.2189800573944073,
+     "rel_ci95": [
+      -1.9473588530394224,
+      2.421010774010842
+     ]
+    }
+   },
+   "dedup": {
+    "all_queries": {
+     "n": 966,
+     "A": 71.60377316148107,
+     "B": 71.969839083576,
+     "diff": -0.3660659220949327,
+     "diff_ci95": [
+      -2.214820477396114,
+      1.430880537449564
+     ],
+     "share_diff_gt0": 0.344,
+     "rel_pct": -0.5086379610628745,
+     "rel_ci95": [
+      -3.044401373651015,
+      2.0187022764670144
+     ]
+    },
+    "valid_both": {
+     "n": 920,
+     "A": 73.32220832773173,
+     "B": 73.65332378837971,
+     "diff": -0.3311154606479789,
+     "diff_ci95": [
+      -1.8622613586462584,
+      1.197728656593072
+     ],
+     "share_diff_gt0": 0.3339,
+     "rel_pct": -0.4495594273509474,
+     "rel_ci95": [
+      -2.506245652602247,
+      1.6465711089192505
+     ]
+    }
+   },
+   "id": "t4/nq/EKLAV-vs-Base",
+   "source": "t4",
+   "dataset": "nq",
+   "A": "EKLAV",
+   "B": "Base",
+   "cap": 8192
+  },
+  {
+   "n_queries": 515,
+   "n_valid_both": 496,
+   "fail_only_B": 6,
+   "fail_only_A": 7,
+   "fail_both": 6,
+   "harness": {
+    "all_queries": {
+     "n": 515,
+     "A": 85.99075262647625,
+     "B": 88.24985050380626,
+     "diff": -2.2590978773300066,
+     "diff_ci95": [
+      -5.865008383335676,
+      1.2971443983795747
+     ],
+     "share_diff_gt0": 0.1081,
+     "rel_pct": -2.559888616732071,
+     "rel_ci95": [
+      -6.500805446564922,
+      1.5172738172072664
+     ]
+    },
+    "valid_both": {
+     "n": 496,
+     "A": 88.36113947960004,
+     "B": 89.79104828632715,
+     "diff": -1.4299088067271128,
+     "diff_ci95": [
+      -4.690050185674977,
+      1.8530966394989854
+     ],
+     "share_diff_gt0": 0.1968,
+     "rel_pct": -1.5924848122581177,
+     "rel_ci95": [
+      -5.135982713999467,
+      2.108349898462824
+     ]
+    }
+   },
+   "dedup": {
+    "all_queries": {
+     "n": 515,
+     "A": 72.57256507852935,
+     "B": 72.27445812761513,
+     "diff": 0.29810695091421735,
+     "diff_ci95": [
+      -1.6698288092869025,
+      2.2735655398134065
+     ],
+     "share_diff_gt0": 0.6136,
+     "rel_pct": 0.41246514832093156,
+     "rel_ci95": [
+      -2.280328228151465,
+      3.20445396382209
+     ]
+    },
+    "valid_both": {
+     "n": 496,
+     "A": 74.52443766117798,
+     "B": 73.85231158346598,
+     "diff": 0.6721260777120079,
+     "diff_ci95": [
+      -1.010973322105348,
+      2.365728239352935
+     ],
+     "share_diff_gt0": 0.7804,
+     "rel_pct": 0.9100948410428404,
+     "rel_ci95": [
+      -1.3566142779604367,
+      3.253687508968734
+     ]
+    }
+   },
+   "id": "t4/aitqa/EKLAV-vs-STD-CoT",
+   "source": "t4",
+   "dataset": "aitqa",
+   "A": "EKLAV",
+   "B": "STD-CoT",
+   "cap": 8192
+  },
+  {
+   "n_queries": 515,
+   "n_valid_both": 402,
+   "fail_only_B": 100,
+   "fail_only_A": 2,
+   "fail_both": 11,
+   "harness": {
+    "all_queries": {
+     "n": 515,
+     "A": 85.99075262647625,
+     "B": 68.22627879573673,
+     "diff": 17.76447383073952,
+     "diff_ci95": [
+      13.362273114531177,
+      22.330910019263325
+     ],
+     "share_diff_gt0": 1.0,
+     "rel_pct": 26.037582796981695,
+     "rel_ci95": [
+      18.841224987028482,
+      34.17248166543944
+     ]
+    },
+    "valid_both": {
+     "n": 402,
+     "A": 89.26439501218701,
+     "B": 87.00303199136286,
+     "diff": 2.261363020824149,
+     "diff_ci95": [
+      -1.3296706269095175,
+      5.920727336777237
+     ],
+     "share_diff_gt0": 0.8936,
+     "rel_pct": 2.5991772574645946,
+     "rel_ci95": [
+      -1.5115392230165972,
+      6.945848864559615
+     ]
+    }
+   },
+   "dedup": {
+    "all_queries": {
+     "n": 515,
+     "A": 72.57256507852935,
+     "B": 61.25284164066147,
+     "diff": 11.319723437867879,
+     "diff_ci95": [
+      8.202510726459336,
+      14.558776412797355
+     ],
+     "share_diff_gt0": 1.0,
+     "rel_pct": 18.480323744447322,
+     "rel_ci95": [
+      12.88540438530847,
+      24.842053982988467
+     ]
+    },
+    "valid_both": {
+     "n": 402,
+     "A": 75.62130908623553,
+     "B": 78.06939981508485,
+     "diff": -2.4480907288493228,
+     "diff_ci95": [
+      -4.341780491700597,
+      -0.5533915485177819
+     ],
+     "share_diff_gt0": 0.0045,
+     "rel_pct": -3.1357878178234615,
+     "rel_ci95": [
+      -5.504481499608136,
+      -0.7144192177428749
+     ]
+    }
+   },
+   "id": "t4/aitqa/EKLAV-vs-NAIVE-SFT",
+   "source": "t4",
+   "dataset": "aitqa",
+   "A": "EKLAV",
+   "B": "NAIVE-SFT",
+   "cap": 8192
+  },
+  {
+   "n_queries": 515,
+   "n_valid_both": 502,
+   "fail_only_B": 0,
+   "fail_only_A": 13,
+   "fail_both": 0,
+   "harness": {
+    "all_queries": {
+     "n": 515,
+     "A": 85.99075262647625,
+     "B": 77.03510289487389,
+     "diff": 8.955649731602364,
+     "diff_ci95": [
+      5.556170512802623,
+      12.363839807195435
+     ],
+     "share_diff_gt0": 1.0,
+     "rel_pct": 11.625414122992359,
+     "rel_ci95": [
+      7.094692674490557,
+      16.21147123694857
+     ]
+    },
+    "valid_both": {
+     "n": 502,
+     "A": 88.21760478612605,
+     "B": 76.80195150621613,
+     "diff": 11.415653279909918,
+     "diff_ci95": [
+      8.284555638165461,
+      14.575184190831463
+     ],
+     "share_diff_gt0": 1.0,
+     "rel_pct": 14.863754183363383,
+     "rel_ci95": [
+      10.698797542419362,
+      19.231978488576154
+     ]
+    }
+   },
+   "dedup": {
+    "all_queries": {
+     "n": 515,
+     "A": 72.57256507852935,
+     "B": 71.89350341974172,
+     "diff": 0.6790616587876315,
+     "diff_ci95": [
+      -1.3066154066989042,
+      2.55380208769911
+     ],
+     "share_diff_gt0": 0.7616,
+     "rel_pct": 0.9445382774337902,
+     "rel_ci95": [
+      -1.8042472641283622,
+      3.6073998261636055
+     ]
+    },
+    "valid_both": {
+     "n": 502,
+     "A": 74.4519342937104,
+     "B": 71.71928732095202,
+     "diff": 2.732646972758374,
+     "diff_ci95": [
+      1.172274703471422,
+      4.332588474645328
+     ],
+     "share_diff_gt0": 0.9998,
+     "rel_pct": 3.810198169607384,
+     "rel_ci95": [
+      1.614286072716315,
+      6.115361259291935
+     ]
+    }
+   },
+   "id": "t4/aitqa/EKLAV-vs-Base",
+   "source": "t4",
+   "dataset": "aitqa",
+   "A": "EKLAV",
+   "B": "Base",
+   "cap": 8192
+  },
+  {
+   "n_queries": 2003,
+   "n_valid_both": 2001,
+   "fail_only_B": 2,
+   "fail_only_A": 0,
+   "fail_both": 0,
+   "harness": {
+    "all_queries": {
+     "n": 2003,
+     "A": 92.51485295885622,
+     "B": 92.77197076377756,
+     "diff": -0.25711780492133585,
+     "diff_ci95": [
+      -0.7527081474018964,
+      0.21943957526468358
+     ],
+     "share_diff_gt0": 0.1498,
+     "rel_pct": -0.2771503103841861,
+     "rel_ci95": [
+      -0.8087259517785558,
+      0.23649571692702437
+     ]
+    },
+    "valid_both": {
+     "n": 2001,
+     "A": 92.5258158426946,
+     "B": 92.86469637173735,
+     "diff": -0.3388805290427541,
+     "diff_ci95": [
+      -0.8079019560285126,
+      0.13781139359831998
+     ],
+     "share_diff_gt0": 0.0785,
+     "rel_pct": -0.3649185775466443,
+     "rel_ci95": [
+      -0.867867794289717,
+      0.14832546490982532
+     ]
+    }
+   },
+   "dedup": {
+    "all_queries": {
+     "n": 2003,
+     "A": 92.51485295885622,
+     "B": 92.73975548602289,
+     "diff": -0.22490252716666248,
+     "diff_ci95": [
+      -0.7165753438938364,
+      0.2485386121081102
+     ],
+     "share_diff_gt0": 0.1812,
+     "rel_pct": -0.24250929494908824,
+     "rel_ci95": [
+      -0.7711178629013449,
+      0.26922988834137174
+     ]
+    },
+    "valid_both": {
+     "n": 2001,
+     "A": 92.5258158426946,
+     "B": 92.83244889480453,
+     "diff": -0.3066330521099303,
+     "diff_ci95": [
+      -0.7738811574656402,
+      0.1624898003247096
+     ],
+     "share_diff_gt0": 0.1,
+     "rel_pct": -0.33030805042900396,
+     "rel_ci95": [
+      -0.8323437065862602,
+      0.17486815381364293
+     ]
+    }
+   },
+   "id": "exp7a_16k/v1/fetaqa/EKLAV-vs-STD-CoT",
+   "source": "exp7a_16k/v1",
+   "dataset": "fetaqa",
+   "A": "EKLAV",
+   "B": "STD-CoT",
+   "cap": 16384
+  },
+  {
+   "n_queries": 2003,
+   "n_valid_both": 1998,
+   "fail_only_B": 4,
+   "fail_only_A": 1,
+   "fail_both": 0,
+   "harness": {
+    "all_queries": {
+     "n": 2003,
+     "A": 92.36760694166401,
+     "B": 92.4212535891357,
+     "diff": -0.053646647471694564,
+     "diff_ci95": [
+      -0.571010860905756,
+      0.45830245904936895
+     ],
+     "share_diff_gt0": 0.4128,
+     "rel_pct": -0.05804579075521307,
+     "rel_ci95": [
+      -0.6165735231767935,
+      0.49547372586397975
+     ]
+    },
+    "valid_both": {
+     "n": 1998,
+     "A": 92.3985569089855,
+     "B": 92.65253800752694,
+     "diff": -0.2539810985414448,
+     "diff_ci95": [
+      -0.7293372917305238,
+      0.20324100944168827
+     ],
+     "share_diff_gt0": 0.1412,
+     "rel_pct": -0.2741221168931301,
+     "rel_ci95": [
+      -0.7868846394166241,
+      0.2199274742213806
+     ]
+    }
+   },
+   "dedup": {
+    "all_queries": {
+     "n": 2003,
+     "A": 92.36760694166401,
+     "B": 92.35469568517541,
+     "diff": 0.012911256488592926,
+     "diff_ci95": [
+      -0.505291504251075,
+      0.5240777517881173
+     ],
+     "share_diff_gt0": 0.5132,
+     "rel_pct": 0.013980075829176722,
+     "rel_ci95": [
+      -0.5441764527463135,
+      0.5684071839825827
+     ]
+    },
+    "valid_both": {
+     "n": 1998,
+     "A": 92.3985569089855,
+     "B": 92.58581354224542,
+     "diff": -0.1872566332599206,
+     "diff_ci95": [
+      -0.6656365007233596,
+      0.2665996409315925
+     ],
+     "share_diff_gt0": 0.2155,
+     "rel_pct": -0.20225197154473173,
+     "rel_ci95": [
+      -0.7168496057918191,
+      0.2893270536659528
+     ]
+    }
+   },
+   "id": "exp7a_16k/v2/fetaqa/EKLAV-vs-STD-CoT",
+   "source": "exp7a_16k/v2",
+   "dataset": "fetaqa",
+   "A": "EKLAV",
+   "B": "STD-CoT",
+   "cap": 16384
+  },
+  {
+   "n_queries": 2003,
+   "n_valid_both": 1996,
+   "fail_only_B": 6,
+   "fail_only_A": 1,
+   "fail_both": 0,
+   "harness": {
+    "all_queries": {
+     "n": 2003,
+     "A": 92.49441951253785,
+     "B": 92.59661217645665,
+     "diff": -0.10219266391879955,
+     "diff_ci95": [
+      -0.4311719280332781,
+      0.21203970386275656
+     ],
+     "share_diff_gt0": 0.2645,
+     "rel_pct": -0.11036328599588092,
+     "rel_ci95": [
+      -0.4652083967755219,
+      0.2285418766238672
+     ]
+    },
+    "valid_both": {
+     "n": 1996,
+     "A": 92.52436103464976,
+     "B": 92.77104919310754,
+     "diff": -0.24668815845778624,
+     "diff_ci95": [
+      -0.548497216726292,
+      0.04772341125706853
+     ],
+     "share_diff_gt0": 0.0508,
+     "rel_pct": -0.2659107130978896,
+     "rel_ci95": [
+      -0.5913301154618629,
+      0.05157427772796116
+     ]
+    }
+   },
+   "dedup": {
+    "all_queries": {
+     "n": 2003,
+     "A": 92.49441951253785,
+     "B": 92.54722558559916,
+     "diff": -0.052806073061319125,
+     "diff_ci95": [
+      -0.38360543471244385,
+      0.26429325465488823
+     ],
+     "share_diff_gt0": 0.3754,
+     "rel_pct": -0.057058515506202306,
+     "rel_ci95": [
+      -0.41409550052835037,
+      0.2851067269281444
+     ]
+    },
+    "valid_both": {
+     "n": 1996,
+     "A": 92.52436103464976,
+     "B": 92.7214894027831,
+     "diff": -0.19712836813334889,
+     "diff_ci95": [
+      -0.4973434317689609,
+      0.1020628942380476
+     ],
+     "share_diff_gt0": 0.0951,
+     "rel_pct": -0.21260267647019906,
+     "rel_ci95": [
+      -0.5355106214599918,
+      0.11021635042036158
+     ]
+    }
+   },
+   "id": "exp7a_16k/mean-of-runs/fetaqa/EKLAV(3 runs)-vs-STD-CoT(2 runs)",
+   "source": "exp7a_16k/mean-of-runs",
+   "dataset": "fetaqa",
+   "A": "EKLAV",
+   "B": "STD-CoT",
+   "cap": 16384,
+   "table15_style_means_x100": {
+    "EKLAV_harness": 92.49441951253785,
+    "STD-CoT_harness": 92.59661217645663,
+    "EKLAV_dedup": 92.49441951253785,
+    "STD-CoT_dedup": 92.54722558559916
+   }
+  },
+  {
+   "n_queries": 2214,
+   "n_valid_both": 2202,
+   "fail_only_B": 11,
+   "fail_only_A": 1,
+   "fail_both": 0,
+   "harness": {
+    "all_queries": {
+     "n": 2214,
+     "A": 90.81398216947133,
+     "B": 90.86192001401231,
+     "diff": -0.047937844540982155,
+     "diff_ci95": [
+      -0.7650303051856518,
+      0.6548766928483487
+     ],
+     "share_diff_gt0": 0.4528,
+     "rel_pct": -0.052759004579244415,
+     "rel_ci95": [
+      -0.8369504714566556,
+      0.7248680487939756
+     ]
+    },
+    "valid_both": {
+     "n": 2202,
+     "A": 90.88827001475715,
+     "B": 91.31166708039204,
+     "diff": -0.4233970656348873,
+     "diff_ci95": [
+      -1.0921069129742076,
+      0.24423765309381645
+     ],
+     "share_diff_gt0": 0.1112,
+     "rel_pct": -0.463683425319705,
+     "rel_ci95": [
+      -1.1918467283098957,
+      0.2683898010225274
+     ]
+    }
+   },
+   "dedup": {
+    "all_queries": {
+     "n": 2214,
+     "A": 90.80038551203393,
+     "B": 90.8346151493735,
+     "diff": -0.03422963733957829,
+     "diff_ci95": [
+      -0.7434366352685597,
+      0.6709553526335049
+     ],
+     "share_diff_gt0": 0.4677,
+     "rel_pct": -0.0376834726313192,
+     "rel_ci95": [
+      -0.8162157645476986,
+      0.7407585647518918
+     ]
+    },
+    "valid_both": {
+     "n": 2202,
+     "A": 90.87459926109393,
+     "B": 91.28421341540097,
+     "diff": -0.40961415430703596,
+     "diff_ci95": [
+      -1.082728532640377,
+      0.25679421355995596
+     ],
+     "share_diff_gt0": 0.1174,
+     "rel_pct": -0.4487239786391456,
+     "rel_ci95": [
+      -1.1829003193757288,
+      0.28396809211946866
+     ]
+    }
+   },
+   "id": "exp7a_16k/v1/ottqa_small/EKLAV-vs-STD-CoT",
+   "source": "exp7a_16k/v1",
+   "dataset": "ottqa_small",
+   "A": "EKLAV",
+   "B": "STD-CoT",
+   "cap": 16384
+  },
+  {
+   "n_queries": 2214,
+   "n_valid_both": 2206,
+   "fail_only_B": 8,
+   "fail_only_A": 0,
+   "fail_both": 0,
+   "harness": {
+    "all_queries": {
+     "n": 2214,
+     "A": 91.2932765487251,
+     "B": 91.12926021356736,
+     "diff": 0.16401633515773995,
+     "diff_ci95": [
+      -0.5279567568705644,
+      0.8610648620934682
+     ],
+     "share_diff_gt0": 0.6703,
+     "rel_pct": 0.17998207685803327,
+     "rel_ci95": [
+      -0.5764739204742992,
+      0.9496986315508005
+     ]
+    },
+    "valid_both": {
+     "n": 2206,
+     "A": 91.32376305689947,
+     "B": 91.4597380384579,
+     "diff": -0.13597498155843368,
+     "diff_ci95": [
+      -0.801311838142816,
+      0.5064943725167197
+     ],
+     "share_diff_gt0": 0.3349,
+     "rel_pct": -0.14867195607017547,
+     "rel_ci95": [
+      -0.8709589717105231,
+      0.5556544581453345
+     ]
+    }
+   },
+   "dedup": {
+    "all_queries": {
+     "n": 2214,
+     "A": 91.25010891128225,
+     "B": 91.05877288928323,
+     "diff": 0.191336021999021,
+     "diff_ci95": [
+      -0.4927046465640629,
+      0.8847728329954223
+     ],
+     "share_diff_gt0": 0.7005,
+     "rel_pct": 0.21012365522612864,
+     "rel_ci95": [
+      -0.5379163985420562,
+      0.9755506498806834
+     ]
+    },
+    "valid_both": {
+     "n": 2206,
+     "A": 91.28043887317396,
+     "B": 91.38899509377747,
+     "diff": -0.10855622060350356,
+     "diff_ci95": [
+      -0.7615497170951144,
+      0.5290532458749978
+     ],
+     "share_diff_gt0": 0.363,
+     "rel_pct": -0.11878478419869941,
+     "rel_ci95": [
+      -0.8299656845806058,
+      0.5800108228062262
+     ]
+    }
+   },
+   "id": "exp7a_16k/v2/ottqa_small/EKLAV-vs-STD-CoT",
+   "source": "exp7a_16k/v2",
+   "dataset": "ottqa_small",
+   "A": "EKLAV",
+   "B": "STD-CoT",
+   "cap": 16384
+  },
+  {
+   "n_queries": 2214,
+   "n_valid_both": 2194,
+   "fail_only_B": 19,
+   "fail_only_A": 1,
+   "fail_both": 0,
+   "harness": {
+    "all_queries": {
+     "n": 2214,
+     "A": 90.98549051625986,
+     "B": 90.99559011378985,
+     "diff": -0.010099597529986681,
+     "diff_ci95": [
+      -0.48029231334664824,
+      0.46747433754616374
+     ],
+     "share_diff_gt0": 0.481,
+     "rel_pct": -0.011098996684737305,
+     "rel_ci95": [
+      -0.526545345141896,
+      0.516237951257983
+     ]
+    },
+    "valid_both": {
+     "n": 2194,
+     "A": 91.02648876981564,
+     "B": 91.39662033370442,
+     "diff": -0.3701315638887763,
+     "diff_ci95": [
+      -0.8025221462073947,
+      0.06895863829813
+     ],
+     "share_diff_gt0": 0.0476,
+     "rel_pct": -0.404972921906044,
+     "rel_ci95": [
+      -0.8763279103991694,
+      0.07584490194865794
+     ]
+    }
+   },
+   "dedup": {
+    "all_queries": {
+     "n": 2214,
+     "A": 90.96656908463311,
+     "B": 90.94669401932836,
+     "diff": 0.019875065304745476,
+     "diff_ci95": [
+      -0.45499561051576864,
+      0.4967048706312155
+     ],
+     "share_diff_gt0": 0.5335,
+     "rel_pct": 0.02185353246652544,
+     "rel_ci95": [
+      -0.49920964012977603,
+      0.5491734141041867
+     ]
+    },
+    "valid_both": {
+     "n": 2194,
+     "A": 91.00739485476477,
+     "B": 91.34727851367812,
+     "diff": -0.33988365891335093,
+     "diff_ci95": [
+      -0.772337480229788,
+      0.10301763630956767
+     ],
+     "share_diff_gt0": 0.061,
+     "rel_pct": -0.37207858235476343,
+     "rel_ci95": [
+      -0.8442466939902783,
+      0.11299236081547215
+     ]
+    }
+   },
+   "id": "exp7a_16k/mean-of-runs/ottqa_small/EKLAV(3 runs)-vs-STD-CoT(2 runs)",
+   "source": "exp7a_16k/mean-of-runs",
+   "dataset": "ottqa_small",
+   "A": "EKLAV",
+   "B": "STD-CoT",
+   "cap": 16384,
+   "table15_style_means_x100": {
+    "EKLAV_harness": 90.98549051625987,
+    "STD-CoT_harness": 90.99559011378983,
+    "EKLAV_dedup": 90.96656908463312,
+    "STD-CoT_dedup": 90.94669401932836
+   }
+  },
+  {
+   "n_queries": 6602,
+   "n_valid_both": 6579,
+   "fail_only_B": 19,
+   "fail_only_A": 4,
+   "fail_both": 0,
+   "harness": {
+    "all_queries": {
+     "n": 6602,
+     "A": 94.61816805782993,
+     "B": 95.14364428362468,
+     "diff": -0.5254762257947476,
+     "diff_ci95": [
+      -0.9133445663716288,
+      -0.12633381454478115
+     ],
+     "share_diff_gt0": 0.0042,
+     "rel_pct": -0.5522977701256584,
+     "rel_ci95": [
+      -0.958385156908447,
+      -0.1332081295056924
+     ]
+    },
+    "valid_both": {
+     "n": 6579,
+     "A": 94.66436735986149,
+     "B": 95.41546428948018,
+     "diff": -0.7510969296186971,
+     "diff_ci95": [
+      -1.114700802032247,
+      -0.38317601900488935
+     ],
+     "share_diff_gt0": 0.0,
+     "rel_pct": -0.7871857410240655,
+     "rel_ci95": [
+      -1.166041188001345,
+      -0.402221200669713
+     ]
+    }
+   },
+   "dedup": {
+    "all_queries": {
+     "n": 6602,
+     "A": 94.58487185506117,
+     "B": 95.12129774367396,
+     "diff": -0.536425888612797,
+     "diff_ci95": [
+      -0.9206236555284271,
+      -0.13804020655101595
+     ],
+     "share_diff_gt0": 0.004,
+     "rel_pct": -0.5639387827301505,
+     "rel_ci95": [
+      -0.9660329109073168,
+      -0.14519329354518976
+     ]
+    },
+    "valid_both": {
+     "n": 6579,
+     "A": 94.63095475449902,
+     "B": 95.39303962665079,
+     "diff": -0.7620848721517746,
+     "diff_ci95": [
+      -1.119521931300591,
+      -0.39629167657151726
+     ],
+     "share_diff_gt0": 0.0,
+     "rel_pct": -0.7988893897651462,
+     "rel_ci95": [
+      -1.1722227072651257,
+      -0.415801535414626
+     ]
+    }
+   },
+   "id": "exp7a_16k/v1/openwikitables/EKLAV-vs-STD-CoT",
+   "source": "exp7a_16k/v1",
+   "dataset": "openwikitables",
+   "A": "EKLAV",
+   "B": "STD-CoT",
+   "cap": 16384
+  },
+  {
+   "n_queries": 6602,
+   "n_valid_both": 6578,
+   "fail_only_B": 20,
+   "fail_only_A": 4,
+   "fail_both": 0,
+   "harness": {
+    "all_queries": {
+     "n": 6602,
+     "A": 94.71328095001515,
+     "B": 95.07650763442618,
+     "diff": -0.3632266844110319,
+     "diff_ci95": [
+      -0.7391133338108755,
+      0.013512186876034657
+     ],
+     "share_diff_gt0": 0.03,
+     "rel_pct": -0.3820362079428246,
+     "rel_ci95": [
+      -0.7759316794262789,
+      0.01423970542520172
+     ]
+    },
+    "valid_both": {
+     "n": 6578,
+     "A": 94.79449218538211,
+     "B": 95.36819860552211,
+     "diff": -0.5737064201399988,
+     "diff_ci95": [
+      -0.9244041398225178,
+      -0.21759954355592806
+     ],
+     "share_diff_gt0": 0.001,
+     "rel_pct": -0.6015699452529866,
+     "rel_ci95": [
+      -0.9678923363686351,
+      -0.22879247747885437
+     ]
+    }
+   },
+   "dedup": {
+    "all_queries": {
+     "n": 6602,
+     "A": 94.70304287619581,
+     "B": 95.03176707107589,
+     "diff": -0.3287241948800812,
+     "diff_ci95": [
+      -0.7032891565388895,
+      0.042156546277691775
+     ],
+     "share_diff_gt0": 0.0431,
+     "rel_pct": -0.34590979944024686,
+     "rel_ci95": [
+      -0.7387983532574263,
+      0.04444932405756533
+     ]
+    },
+    "valid_both": {
+     "n": 6578,
+     "A": 94.78421675769053,
+     "B": 95.3232948050906,
+     "diff": -0.5390780474000678,
+     "diff_ci95": [
+      -0.8861958786925289,
+      -0.18323610816942135
+     ],
+     "share_diff_gt0": 0.0025,
+     "rel_pct": -0.5655260327523626,
+     "rel_ci95": [
+      -0.9282637378131998,
+      -0.19250625121154324
+     ]
+    }
+   },
+   "id": "exp7a_16k/v2/openwikitables/EKLAV-vs-STD-CoT",
+   "source": "exp7a_16k/v2",
+   "dataset": "openwikitables",
+   "A": "EKLAV",
+   "B": "STD-CoT",
+   "cap": 16384
+  },
+  {
+   "n_queries": 6602,
+   "n_valid_both": 6553,
+   "fail_only_B": 39,
+   "fail_only_A": 10,
+   "fail_both": 0,
+   "harness": {
+    "all_queries": {
+     "n": 6602,
+     "A": 94.67871331037537,
+     "B": 95.11007595902541,
+     "diff": -0.4313626486500368,
+     "diff_ci95": [
+      -0.6857008388512283,
+      -0.17773140902667428
+     ],
+     "share_diff_gt0": 0.0007,
+     "rel_pct": -0.4535404312324103,
+     "rel_ci95": [
+      -0.720213751517453,
+      -0.18736534000999336
+     ]
+    },
+    "valid_both": {
+     "n": 6553,
+     "A": 94.72701936445264,
+     "B": 95.39640688116212,
+     "diff": -0.6693875167094774,
+     "diff_ci95": [
+      -0.9088872574597442,
+      -0.4323552623693041
+     ],
+     "share_diff_gt0": 0.0,
+     "rel_pct": -0.7016904919106141,
+     "rel_ci95": [
+      -0.9522547350134346,
+      -0.4537234194619172
+     ]
+    }
+   },
+   "dedup": {
+    "all_queries": {
+     "n": 6602,
+     "A": 94.66260911055141,
+     "B": 95.07653240737493,
+     "diff": -0.41392329682351203,
+     "diff_ci95": [
+      -0.6669343254845689,
+      -0.1613270067186897
+     ],
+     "share_diff_gt0": 0.0007,
+     "rel_pct": -0.435358007220933,
+     "rel_ci95": [
+      -0.7014734055320945,
+      -0.1699774913525062
+     ]
+    },
+    "valid_both": {
+     "n": 6553,
+     "A": 94.71079474561581,
+     "B": 95.3626125078985,
+     "diff": -0.6518177622826897,
+     "diff_ci95": [
+      -0.8905404880227656,
+      -0.41357232895871154
+     ],
+     "share_diff_gt0": 0.0,
+     "rel_pct": -0.6835150014673752,
+     "rel_ci95": [
+      -0.9331074470561747,
+      -0.43462650152563076
+     ]
+    }
+   },
+   "id": "exp7a_16k/mean-of-runs/openwikitables/EKLAV(3 runs)-vs-STD-CoT(2 runs)",
+   "source": "exp7a_16k/mean-of-runs",
+   "dataset": "openwikitables",
+   "A": "EKLAV",
+   "B": "STD-CoT",
+   "cap": 16384,
+   "table15_style_means_x100": {
+    "EKLAV_harness": 94.67871331037537,
+    "STD-CoT_harness": 95.11007595902542,
+    "EKLAV_dedup": 94.66260911055141,
+    "STD-CoT_dedup": 95.07653240737493
+   }
+  }
+ ],
+ "elapsed_seconds": 117.1668016910553
+}

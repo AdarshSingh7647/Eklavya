@@ -1,0 +1,22 @@
+{
+ "benchmark": "bright",
+ "subset": "biology",
+ "n_queries": 103,
+ "mrr": 0.6079,
+ "recall@1": 0.1491,
+ "precision@1": 0.4854,
+ "ndcg@1": 0.4854,
+ "perfect_recall@1": 0.0194,
+ "recall@5": 0.4467,
+ "precision@5": 0.2913,
+ "ndcg@5": 0.4531,
+ "perfect_recall@5": 0.165,
+ "recall@10": 0.5953,
+ "precision@10": 0.2078,
+ "ndcg@10": 0.5094,
+ "perfect_recall@10": 0.3204,
+ "recall@20": 0.7215,
+ "precision@20": 0.1291,
+ "ndcg@20": 0.5535,
+ "perfect_recall@20": 0.4563
+}

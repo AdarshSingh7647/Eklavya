@@ -33,14 +33,14 @@ def _entries(task: str, method: str, base_models: Dict[str, str], names: Dict[st
     return [Checkpoint(task, method, size, f"{HF_USER}/{name}", base_models[size]) for size, name in names.items()]
 
 
-_PASSAGE_BASES = {"0.6b": "Qwen/Qwen3-0.6B", "4b": "Qwen/Qwen3-4B", "8b": "Qwen/Qwen3-8B",
+_PASSAGE_BASES = {"4b": "Qwen/Qwen3-4B", "8b": "Qwen/Qwen3-8B",
                   "9b": "zai-org/GLM-Z1-9B-0414", "14b": "Qwen/Qwen3-14B"}
 
 CHECKPOINTS: List[Checkpoint] = (
     _entries("passage_reranking", EKLAV, _PASSAGE_BASES,
-             {size: f"Eklav-Passage-{size.upper()}" for size in ("0.6b", "4b", "8b", "9b", "14b")})
+             {size: f"Eklav-Passage-{size.upper()}" for size in ("4b", "8b", "9b", "14b")})
     + _entries("passage_reranking", STD_SFT, _PASSAGE_BASES,
-               {size: f"Std-SFT-Passage-{size.upper()}" for size in ("0.6b", "4b", "8b", "9b", "14b")})
+               {size: f"Std-SFT-Passage-{size.upper()}" for size in ("4b", "8b", "9b", "14b")})
     + _entries("table_reranking", EKLAV, {"8b": "Qwen/Qwen3-8B"}, {"8b": "Eklav-Table-8B"})
     + _entries("table_reranking", STD_SFT, {"8b": "Qwen/Qwen3-8B"}, {"8b": "Std-SFT-Table-8B"})
     + _entries("table_reranking", NAIVE_SFT, {"8b": "Qwen/Qwen3-8B"}, {"8b": "Naive-SFT-Table-8B"})

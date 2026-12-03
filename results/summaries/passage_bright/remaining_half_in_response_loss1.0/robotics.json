@@ -1,0 +1,22 @@
+{
+  "benchmark": "bright",
+  "subset": "robotics",
+  "n_queries": 101,
+  "mrr": 0.221,
+  "recall@1": 0.0562,
+  "precision@1": 0.1188,
+  "ndcg@1": 0.1188,
+  "perfect_recall@1": 0.0396,
+  "recall@5": 0.151,
+  "precision@5": 0.0911,
+  "ndcg@5": 0.1492,
+  "perfect_recall@5": 0.0891,
+  "recall@10": 0.2354,
+  "precision@10": 0.0782,
+  "ndcg@10": 0.1767,
+  "perfect_recall@10": 0.1485,
+  "recall@20": 0.3295,
+  "precision@20": 0.0584,
+  "ndcg@20": 0.2018,
+  "perfect_recall@20": 0.198
+}

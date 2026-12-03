@@ -1,0 +1,22 @@
+{
+  "benchmark": "beir_rank1",
+  "subset": "FiQA2018__s2of7",
+  "n_queries": 92,
+  "mrr": 0.5499,
+  "recall@1": 0.1965,
+  "precision@1": 0.4457,
+  "ndcg@1": 0.4457,
+  "perfect_recall@1": 0.0761,
+  "recall@5": 0.3963,
+  "precision@5": 0.2174,
+  "ndcg@5": 0.4047,
+  "perfect_recall@5": 0.163,
+  "recall@10": 0.4487,
+  "precision@10": 0.1272,
+  "ndcg@10": 0.4183,
+  "perfect_recall@10": 0.1957,
+  "recall@20": 0.4883,
+  "precision@20": 0.0712,
+  "ndcg@20": 0.4329,
+  "perfect_recall@20": 0.25
+}

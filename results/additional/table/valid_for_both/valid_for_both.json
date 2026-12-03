@@ -1,0 +1,86 @@
+[
+ {
+  "benchmark": "FeTaQA",
+  "n": 2003,
+  "valid_for_both": 1837,
+  "std_on_valid_both": 93.96,
+  "eklav_on_valid_both": 93.88,
+  "difference_eklav_minus_std": -0.08,
+  "ci95": [
+   -0.62,
+   0.46
+  ],
+  "only_std_failed": 166,
+  "only_eklav_failed": 0,
+  "both_failed": 0,
+  "difference_all_queries": 3.88,
+  "table4_std": 88.06,
+  "table4_eklav": 91.95,
+  "std_failures": 166,
+  "std_failures_reaching_limit": 165,
+  "observed_generation_limit_tokens": 4092
+ },
+ {
+  "benchmark": "OTT-QA (small)",
+  "n": 2214,
+  "valid_for_both": 1890,
+  "std_on_valid_both": 93.89,
+  "eklav_on_valid_both": 92.2,
+  "difference_eklav_minus_std": -1.69,
+  "ci95": [
+   -2.41,
+   -0.97
+  ],
+  "only_std_failed": 322,
+  "only_eklav_failed": 2,
+  "both_failed": 0,
+  "difference_all_queries": 7.08,
+  "table4_std": 83.2,
+  "table4_eklav": 90.27,
+  "std_failures": 322,
+  "std_failures_reaching_limit": 321,
+  "observed_generation_limit_tokens": 4093
+ },
+ {
+  "benchmark": "OpenWikiTables",
+  "n": 6602,
+  "valid_for_both": 6032,
+  "std_on_valid_both": 96.61,
+  "eklav_on_valid_both": 94.53,
+  "difference_eklav_minus_std": -2.08,
+  "ci95": [
+   -2.49,
+   -1.66
+  ],
+  "only_std_failed": 565,
+  "only_eklav_failed": 4,
+  "both_failed": 1,
+  "difference_all_queries": 3.49,
+  "table4_std": 90.29,
+  "table4_eklav": 93.78,
+  "std_failures": 566,
+  "std_failures_reaching_limit": 566,
+  "observed_generation_limit_tokens": 4098
+ },
+ {
+  "benchmark": "AITQA",
+  "n": 515,
+  "valid_for_both": 496,
+  "std_on_valid_both": 89.79,
+  "eklav_on_valid_both": 88.36,
+  "difference_eklav_minus_std": -1.43,
+  "ci95": [
+   -4.69,
+   1.85
+  ],
+  "only_std_failed": 6,
+  "only_eklav_failed": 7,
+  "both_failed": 6,
+  "difference_all_queries": -2.26,
+  "table4_std": 88.25,
+  "table4_eklav": 85.99,
+  "std_failures": 12,
+  "std_failures_reaching_limit": 10,
+  "observed_generation_limit_tokens": 8192
+ }
+]

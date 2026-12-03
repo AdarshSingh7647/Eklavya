@@ -1,0 +1,22 @@
+{
+  "benchmark": "bright",
+  "subset": "economics",
+  "n_queries": 103,
+  "mrr": 0.3612,
+  "recall@1": 0.142,
+  "precision@1": 0.2718,
+  "ndcg@1": 0.2718,
+  "perfect_recall@1": 0.1068,
+  "recall@5": 0.2638,
+  "precision@5": 0.167,
+  "ndcg@5": 0.2964,
+  "perfect_recall@5": 0.165,
+  "recall@10": 0.3011,
+  "precision@10": 0.1252,
+  "ndcg@10": 0.3035,
+  "perfect_recall@10": 0.1845,
+  "recall@20": 0.369,
+  "precision@20": 0.0893,
+  "ndcg@20": 0.3162,
+  "perfect_recall@20": 0.2427
+}

@@ -1,0 +1,19 @@
+{
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "gpu_compute_cap": "8.0",
+  "gpu_driver": "615.71.09",
+  "benchmark": "bright",
+  "subset": "stackoverflow",
+  "model_tag": "hint10_bright_stackoverflow",
+  "n_queries": 117,
+  "n_pairs": 11700,
+  "max_output_tokens": 4096,
+  "max_model_len": 20000,
+  "max_prompt_tokens": 15648,
+  "n_reached_4096": 39,
+  "n_over_4096": 0,
+  "n_hit_cap": 39,
+  "n_repaired": 39,
+  "mean_gen_tokens": 209.98,
+  "max_gen_tokens": 4096
+}

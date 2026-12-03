@@ -1,0 +1,19 @@
+{
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "gpu_compute_cap": "8.0",
+  "gpu_driver": "615.71.09",
+  "benchmark": "beir_rank1",
+  "subset": "SCIDOCS__s9of10",
+  "model_tag": "base_beir_rank1_SCIDOCS__s9of10",
+  "n_queries": 100,
+  "n_pairs": 10000,
+  "max_output_tokens": 4096,
+  "max_model_len": 20000,
+  "max_prompt_tokens": 15648,
+  "n_reached_4096": 0,
+  "n_over_4096": 0,
+  "n_hit_cap": 0,
+  "n_repaired": 0,
+  "mean_gen_tokens": 305.84,
+  "max_gen_tokens": 1486
+}

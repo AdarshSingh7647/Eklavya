@@ -1,0 +1,22 @@
+{
+  "benchmark": "bright",
+  "subset": "aops",
+  "n_queries": 111,
+  "mrr": 0.1805,
+  "recall@1": 0.028,
+  "precision@1": 0.1351,
+  "ndcg@1": 0.1351,
+  "perfect_recall@1": 0.0,
+  "recall@5": 0.0749,
+  "precision@5": 0.0793,
+  "ndcg@5": 0.0993,
+  "perfect_recall@5": 0.0,
+  "recall@10": 0.1112,
+  "precision@10": 0.0586,
+  "ndcg@10": 0.1064,
+  "perfect_recall@10": 0.018,
+  "recall@20": 0.1193,
+  "precision@20": 0.032,
+  "ndcg@20": 0.1101,
+  "perfect_recall@20": 0.018
+}

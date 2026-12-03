@@ -1,0 +1,5 @@
+{
+  "domain": "robotics",
+  "ndcg_at_10": 0.25256515714922906,
+  "n_queries": 101
+}

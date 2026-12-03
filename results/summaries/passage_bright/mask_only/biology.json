@@ -1,0 +1,5 @@
+{
+  "domain": "biology",
+  "ndcg_at_10": 0.44944803103873604,
+  "n_queries": 103
+}

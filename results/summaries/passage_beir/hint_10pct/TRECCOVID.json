@@ -1,0 +1,22 @@
+{
+  "benchmark": "beir_rank1",
+  "subset": "TRECCOVID",
+  "n_queries": 50,
+  "mrr": 0.9867,
+  "recall@1": 0.0026,
+  "precision@1": 0.98,
+  "ndcg@1": 0.98,
+  "perfect_recall@1": 0.0,
+  "recall@5": 0.0118,
+  "precision@5": 0.912,
+  "ndcg@5": 0.9251,
+  "perfect_recall@5": 0.0,
+  "recall@10": 0.0232,
+  "precision@10": 0.892,
+  "ndcg@10": 0.9077,
+  "perfect_recall@10": 0.0,
+  "recall@20": 0.0426,
+  "precision@20": 0.831,
+  "ndcg@20": 0.8592,
+  "perfect_recall@20": 0.0
+}

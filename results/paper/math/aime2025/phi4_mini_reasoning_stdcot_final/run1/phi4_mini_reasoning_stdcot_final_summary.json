@@ -1,0 +1,14 @@
+{
+ "tag": "phi4_mini_reasoning_stdcot_final",
+ "n": 30,
+ "n_correct": 9,
+ "pass_at_1": 0.3,
+ "boxed_rate": 0.8666666666666667,
+ "pct_correct": 30.0,
+ "pct_wrong": 56.666666666666664,
+ "pct_wrong_format": 13.333333333333334,
+ "elapsed_s": 256.9590919017792,
+ "avg_time_per_query_s": 8.565303063392639,
+ "throughput_tok_per_s": 1709.9725748095145,
+ "avg_reasoning_tokens": 14311.133333333333
+}

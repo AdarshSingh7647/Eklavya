@@ -1,0 +1,5 @@
+{
+  "domain": "theoremqa_questions",
+  "ndcg_at_10": 0.25015692411287543,
+  "n_queries": 194
+}

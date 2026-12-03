@@ -1,0 +1,19 @@
+{
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "gpu_compute_cap": "8.0",
+  "gpu_driver": "615.71.09",
+  "benchmark": "bright",
+  "subset": "theoremqa_questions",
+  "model_tag": "hint10_bright_theoremqa_questions",
+  "n_queries": 194,
+  "n_pairs": 19400,
+  "max_output_tokens": 4096,
+  "max_model_len": 20000,
+  "max_prompt_tokens": 15648,
+  "n_reached_4096": 17,
+  "n_over_4096": 0,
+  "n_hit_cap": 17,
+  "n_repaired": 17,
+  "mean_gen_tokens": 203.05,
+  "max_gen_tokens": 4096
+}

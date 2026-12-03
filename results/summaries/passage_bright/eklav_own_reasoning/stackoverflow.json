@@ -1,0 +1,22 @@
+{
+  "benchmark": "bright",
+  "subset": "stackoverflow",
+  "n_queries": 117,
+  "mrr": 0.37,
+  "recall@1": 0.1052,
+  "precision@1": 0.2479,
+  "ndcg@1": 0.2479,
+  "perfect_recall@1": 0.0427,
+  "recall@5": 0.3087,
+  "precision@5": 0.1726,
+  "ndcg@5": 0.2908,
+  "perfect_recall@5": 0.188,
+  "recall@10": 0.3887,
+  "precision@10": 0.1231,
+  "ndcg@10": 0.3201,
+  "perfect_recall@10": 0.2564,
+  "recall@20": 0.4529,
+  "precision@20": 0.0846,
+  "ndcg@20": 0.345,
+  "perfect_recall@20": 0.3162
+}
